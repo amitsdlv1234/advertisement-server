@@ -1,0 +1,229 @@
+{
+  "tenantId": "up.sitapur",
+  "moduleName": "egov-location",
+  "TenantBoundary": [
+    {
+      "hierarchyType": {
+        "code": "REVENUE",
+        "name": "REVENUE"
+      },
+      "boundary": {
+        "id": 1,
+        "boundaryNum": 1,
+        "name": "Sitapur",
+        "localname": "Sitapur",
+        "longitude": null,
+        "latitude": null,
+        "label": "City",
+        "code": "up.sitapur",
+        "children": [
+          {
+            "id": 2,
+            "boundaryNum": 1,
+            "name": "Zone 1",
+            "localname": "Zone1",
+            "longitude": null,
+            "latitude": null,
+            "label": "Zone",
+            "code": "Z1",
+            "children": [
+              {
+                "id": 3,
+                "boundaryNum": 1,
+                "name": "Block 1",
+                "localname": "Block1",
+                "longitude": null,
+                "latitude": null,
+                "label": "Block",
+                "code": "B1",
+                "children": [
+                  {
+                    "id": 4,
+                    "boundaryNum": 1,
+                    "name": "Locality A1",
+                    "localname": "Locality A1",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "ST01",
+                    "pincode": [261001],
+                    "area": "Area1",
+                    "children": []
+                  },
+                  {
+                    "id": 5,
+                    "boundaryNum": 1,
+                    "name": "Locality A2",
+                    "localname": "Locality A2",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "ST02",
+                    "pincode": [261002],
+                    "area": "Area1",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": 6,
+                "boundaryNum": 1,
+                "name": "Block 2",
+                "localname": "Block2",
+                "longitude": null,
+                "latitude": null,
+                "label": "Block",
+                "code": "B2",
+                "children": [
+                  {
+                    "id": 7,
+                    "boundaryNum": 1,
+                    "name": "Locality B1",
+                    "localname": "Locality B1",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "ST03",
+                    "pincode": [261003],
+                    "area": "Area2",
+                    "children": []
+                  },
+                  {
+                    "id": 8,
+                    "boundaryNum": 1,
+                    "name": "Locality B2",
+                    "localname": "Locality B2",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "ST04",
+                    "pincode": [261004],
+                    "area": "Area2",
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 9,
+            "boundaryNum": 1,
+            "name": "Other",
+            "localname": "Other",
+            "longitude": null,
+            "latitude": null,
+            "label": "Locality",
+            "code": "OTH1",
+            "children": []
+          },
+          {
+            "id": 10,
+            "boundaryNum": 1,
+            "name": "GP 1",
+            "localname": "GP1",
+            "longitude": null,
+            "latitude": null,
+            "label": "GP",
+            "code": "GP1",
+            "children": [
+              {
+                "id": 11,
+                "boundaryNum": 1,
+                "name": "Village 1",
+                "localname": "Village local 1",
+                "longitude": null,
+                "latitude": null,
+                "label": "Village",
+                "code": "VIL1",
+                "pincode": [261005],
+                "area": "V-Area1",
+                "children": []
+              },
+              {
+                "id": 12,
+                "boundaryNum": 1,
+                "name": "Village 2",
+                "localname": "Village local 2",
+                "longitude": null,
+                "latitude": null,
+                "label": "Village",
+                "code": "VIL2",
+                "pincode": [261006],
+                "area": "V-Area1",
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "hierarchyType": {
+        "code": "ADMIN",
+        "name": "ADMIN"
+      },
+      "boundary": {
+        "id": 1,
+        "boundaryNum": 1,
+        "name": "Sitapur",
+        "localname": "Sitapur",
+        "longitude": null,
+        "latitude": null,
+        "label": "City",
+        "code": "up.sitapur",
+        "children": [
+          {
+            "id": 2,
+            "boundaryNum": 1,
+            "name": "Zone 1",
+            "localname": "Zone1",
+            "longitude": null,
+            "latitude": null,
+            "label": "Zone",
+            "code": "Z1",
+            "children": [
+              {
+                "id": 3,
+                "boundaryNum": 1,
+                "name": "Block 1",
+                "localname": "Block1",
+                "longitude": null,
+                "latitude": null,
+                "label": "Block",
+                "code": "B1",
+                "children": [
+                  {
+                    "id": 4,
+                    "boundaryNum": 1,
+                    "name": "Locality A1",
+                    "localname": "Locality A1",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "ST01",
+                    "pincode": [261001],
+                    "area": "A1",
+                    "children": []
+                  },
+                  {
+                    "id": 5,
+                    "boundaryNum": 1,
+                    "name": "Locality A2",
+                    "localname": "Locality A2",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "ST02",
+                    "pincode": [261002],
+                    "area": "A1",
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

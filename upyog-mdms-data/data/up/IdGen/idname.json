@@ -1,0 +1,12 @@
+{
+  "tenantId": "up",
+  "moduleName": "IdGen",
+  "idname": [
+    {
+      "name": "vehicle.license.applicationnumber",
+      "format": "VL-[cy:yyyy-MM-dd]-[SEQ_vehicle_license_applicationnumber]",
+      "startingNumber": 1,
+      "idname": "vehicle_license_applicationnumber_seq"
+    }
+  ]
+}

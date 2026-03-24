@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: org.egov.filestore.persistence.repository.ArtifactRepositoryTest
+-------------------------------------------------------------------------------
+Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.122 s - in org.egov.filestore.persistence.repository.ArtifactRepositoryTest

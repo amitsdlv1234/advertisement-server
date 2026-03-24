@@ -1,0 +1,98 @@
+{
+  "tenantId": "up",
+  "moduleName": "VehicleLicense",
+  "businessService": [
+    {
+      "businessService": "VEHICLE_LICENSE",
+      "business": "vehiclelicense",
+      "states": [
+        {
+          "state": "",
+          "applicationStatus": "APPLIED",
+          "docUploadRequired": true,
+          "isStartState": true,
+          "actions": [
+            {
+              "action": "SUBMIT",
+              "nextState": "PENDING_VERIFICATION",
+              "roles": ["CITIZEN","ULB_OPERATOR"]
+            }
+          ]
+        },
+        {
+          "state": "PENDING_VERIFICATION",
+          "applicationStatus": "UNDER_VERIFICATION",
+          "actions": [
+            {
+              "action": "VERIFY",
+              "nextState": "PENDING_FITNESS",
+              "roles": ["ULBEO"]
+            },
+            {
+              "action": "REJECT",
+              "nextState": "REJECTED",
+              "roles": ["ULBEO"]
+            }
+          ]
+        },
+        {
+          "state": "PENDING_FITNESS",
+          "applicationStatus": "FITNESS_CHECK",
+          "actions": [
+            {
+              "action": "APPROVE_FITNESS",
+              "nextState": "PENDING_DNO_APPROVAL",
+              "roles": ["ULBEO"]
+            },
+            {
+              "action": "REJECT",
+              "nextState": "REJECTED",
+              "roles": ["ULBEO"]
+            }
+          ]
+        },
+        {
+          "state": "PENDING_DNO_APPROVAL",
+          "applicationStatus": "AWAITING_FINAL_APPROVAL",
+          "actions": [
+            {
+              "action": "APPROVE",
+              "nextState": "LICENSED",
+              "roles": ["DNO"]
+            },
+            {
+              "action": "REJECT",
+              "nextState": "REJECTED",
+              "roles": ["DNO"]
+            }
+          ]
+        },
+        {
+          "state": "LICENSED",
+          "applicationStatus": "APPROVED",
+          "isTerminateState": true,
+          "actions": [
+            {
+              "action": "DOWNLOAD_LICENSE",
+              "roles": ["CITIZEN","ULB_OPERATOR","ULBEO","DNO"]
+            },
+            {
+              "action": "UPLOAD_TANKER_PHOTO",
+              "roles": ["ULB_OPERATOR"]
+            },
+            {
+              "action": "RENEW",
+              "nextState": "PENDING_VERIFICATION",
+              "roles": ["CITIZEN","ULB_OPERATOR"]
+            }
+          ]
+        },
+        {
+          "state": "REJECTED",
+          "applicationStatus": "REJECTED",
+          "isTerminateState": true
+        }
+      ]
+    }
+  ]
+}

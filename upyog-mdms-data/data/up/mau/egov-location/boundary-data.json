@@ -1,0 +1,12 @@
+{
+  "tenantId": "up.mau",
+  "moduleName": "egov-location",
+  "Boundary": [
+    {
+      "code": "WARD1",
+      "name": "Ward 1",
+      "label": "Ward",
+      "children": []
+    }
+  ]
+}

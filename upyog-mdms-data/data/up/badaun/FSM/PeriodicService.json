@@ -1,0 +1,10 @@
+{
+  "tenantId": "up.badaun",
+  "moduleName": "FSM",
+  "PeriodicService": [
+    {
+      "timeLimit": 7200000,
+      "isSchedularConfiguration": true
+    }
+  ]
+}

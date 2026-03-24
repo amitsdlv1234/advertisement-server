@@ -1,0 +1,58 @@
+{
+  "tenantId": "up",
+  "moduleName": "common-masters",
+  "bdTemplate": [
+    {
+      "template": "bd-uttarpradesh",
+      "code": "up.agra"
+    },
+    {
+      "template": "bd-uttarpradesh",
+      "code": "up.allahabad"
+    },
+    {
+      "template": "bd-uttarpradesh",
+      "code": "up.babina"
+    },
+    {
+      "template": "bd-uttarpradesh",
+      "code": "up.bareilly"
+    },
+    {
+      "template": "bd-uttarpradesh",
+      "code": "up.jhansi"
+    },
+    {
+      "template": "bd-uttarpradesh",
+      "code": "up.kanpur"
+    },
+    {
+      "template": "bd-uttarpradesh",
+      "code": "up.lucknow"
+    },
+    {
+      "template": "bd-uttarpradesh",
+      "code": "up.faizabad"
+    },
+    {
+      "template": "bd-uttarpradesh",
+      "code": "up.fatehgarh"
+    },
+    {
+      "template": "bd-uttarpradesh",
+      "code": "up.mathura"
+    },
+    {
+      "template": "bd-uttarpradesh",
+      "code": "up.meerut"
+    },
+    {
+      "template": "bd-uttarpradesh",
+      "code": "up.shahjahanpur"
+    },
+    {
+      "template": "bd-uttarpradesh",
+      "code": "up.varanasi"
+    }
+  ]
+}

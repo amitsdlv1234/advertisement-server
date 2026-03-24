@@ -1,0 +1,8 @@
+{
+    "tenantId": "up",
+    "moduleName": "common-masters",
+    "cityDashboardIntegration": [{
+        "isActive": true
+    }]
+  }
+  

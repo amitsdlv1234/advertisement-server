@@ -1,0 +1,318 @@
+{
+  "tenantId": "up",
+  "moduleName": "tenant",
+  "assessmentconfig": [
+    {
+      "tenant": "up.akbarpur",
+      "enabled": true,
+      "financialyear": "2021-22",
+      "isRented": true
+    },
+    {
+      "tenant": "up.aligarh",
+      "enabled": true,
+      "financialyear": "2021-22",
+      "isRented": true
+    },
+    {
+      "tenant": "up.amroha",
+      "enabled": true,
+      "financialyear": "2021-22",
+      "isRented": true
+    },
+    {
+      "tenant": "up.ayodhya",
+      "enabled": true,
+      "financialyear": "2021-22",
+      "isRented": true
+    },
+    {
+      "tenant": "up.azamgarh",
+      "enabled": true,
+      "financialyear": "2021-22",
+      "isRented": true
+    },
+    {
+      "tenant": "up.baghpat",
+      "enabled": true,
+      "financialyear": "2021-22",
+      "isRented": true
+    },
+    {
+      "tenant": "up.badaun",
+      "enabled": true,
+      "financialyear": "2021-22",
+      "isRented": true
+    },
+    {
+      "tenant": "up.bahraich",
+      "enabled": true,
+      "financialyear": "2021-22",
+      "isRented": true
+    },
+    {
+      "tenant": "up.basti",
+      "enabled": true,
+      "financialyear": "2021-22",
+      "isRented": true
+    },
+    {
+      "tenant": "up.bijnor",
+      "enabled": true,
+      "financialyear": "2021-22",
+      "isRented": true
+    },
+    {
+      "tenant": "up.bulandshahr",
+      "enabled": true,
+      "financialyear": "2021-22",
+      "isRented": true
+    },
+    {
+      "tenant": "up.deoria",
+      "enabled": true,
+      "financialyear": "2021-22",
+      "isRented": true
+    },
+    {
+      "tenant": "up.etawah",
+      "enabled": true,
+      "financialyear": "2021-22",
+      "isRented": true
+    },
+    {
+      "tenant": "up.farrukhabad",
+      "enabled": true,
+      "financialyear": "2021-22",
+      "isRented": true
+    },
+    {
+      "tenant": "up.firozabad",
+      "enabled": true,
+      "financialyear": "2021-22",
+      "isRented": true
+    },
+    {
+      "tenant": "up.ghaziabad",
+      "enabled": true,
+      "financialyear": "2021-22",
+      "isRented": true
+    },
+    {
+      "tenant": "up.gonda",
+      "enabled": true,
+      "financialyear": "2021-22",
+      "isRented": true
+    },
+    {
+      "tenant": "up.gorakhpur",
+      "enabled": true,
+      "financialyear": "2021-22",
+      "isRented": true
+    },
+    {
+      "tenant": "up.hardoi",
+      "enabled": true,
+      "financialyear": "2021-22",
+      "isRented": true
+    },
+    {
+      "tenant": "up.hathras",
+      "enabled": true,
+      "financialyear": "2021-22",
+      "isRented": true
+    },
+    {
+      "tenant": "up.jhansi",
+      "enabled": true,
+      "financialyear": "2021-22",
+      "isRented": true
+    },
+    {
+      "tenant": "up.jalaun",
+      "enabled": true,
+      "financialyear": "2021-22",
+      "isRented": true
+    },
+    {
+      "tenant": "up.jaunpur",
+      "enabled": true,
+      "financialyear": "2021-22",
+      "isRented": true
+    },
+    {
+      "tenant": "up.kanpur",
+      "enabled": true,
+      "financialyear": "2021-22",
+      "isRented": true
+    },
+    {
+      "tenant": "up.lakhimpur",
+      "enabled": true,
+      "financialyear": "2021-22",
+      "isRented": true
+    },
+    {
+      "tenant": "up.lalitpur",
+      "enabled": true,
+      "financialyear": "2021-22",
+      "isRented": true
+    },
+    {
+      "tenant": "up.lucknow",
+      "enabled": true,
+      "financialyear": "2021-22",
+      "isRented": true
+    },
+    {
+      "tenant": "up.mainpuri",
+      "enabled": true,
+      "financialyear": "2021-22",
+      "isRented": true
+    },
+    {
+      "tenant": "up.mathura",
+      "enabled": true,
+      "financialyear": "2021-22",
+      "isRented": true
+    },
+    {
+      "tenant": "up.meerut",
+      "enabled": true,
+      "financialyear": "2021-22",
+      "isRented": true
+    },
+    {
+      "tenant": "up.mirzapur",
+      "enabled": true,
+      "financialyear": "2021-22",
+      "isRented": true
+    },
+    {
+      "tenant": "up.modinagar",
+      "enabled": true,
+      "financialyear": "2021-22",
+      "isRented": true
+    },
+    {
+      "tenant": "up.muzaffarnagar",
+      "enabled": true,
+      "financialyear": "2021-22",
+      "isRented": true
+    },
+    {
+      "tenant": "up.mau",
+      "enabled": true,
+      "financialyear": "2021-22",
+      "isRented": true
+    },
+    {
+      "tenant": "up.pilibhit",
+      "enabled": true,
+      "financialyear": "2021-22",
+      "isRented": true
+    },
+    {
+      "tenant": "up.prayagraj",
+      "enabled": true,
+      "financialyear": "2021-22",
+      "isRented": true
+    },
+    {
+      "tenant": "up.raebareli",
+      "enabled": true,
+      "financialyear": "2021-22",
+      "isRented": true
+    },
+    {
+      "tenant": "up.rampur",
+      "enabled": true,
+      "financialyear": "2021-22",
+      "isRented": true
+    },
+    {
+      "tenant": "up.saharanpur",
+      "enabled": true,
+      "financialyear": "2021-22",
+      "isRented": true
+    },
+    {
+      "tenant": "up.sambhal",
+      "enabled": true,
+      "financialyear": "2021-22",
+      "isRented": true
+    },
+    {
+      "tenant": "up.shahjahanpur",
+      "enabled": true,
+      "financialyear": "2021-22",
+      "isRented": true
+    },
+    {
+      "tenant": "up.shamli",
+      "enabled": true,
+      "financialyear": "2021-22",
+      "isRented": true
+    },
+    {
+      "tenant": "up.sitapur",
+      "enabled": true,
+      "financialyear": "2021-22",
+      "isRented": true
+    },
+    {
+      "tenant": "up.sultanpur",
+      "enabled": true,
+      "financialyear": "2021-22",
+      "isRented": true
+    },
+    {
+      "tenant": "up.sikhohabad",
+      "enabled": true,
+      "financialyear": "2021-22",
+      "isRented": true
+    },
+    {
+      "tenant": "up.unnao",
+      "enabled": true,
+      "financialyear": "2021-22",
+      "isRented": true
+    },
+    {
+      "tenant": "up.varanasi",
+      "enabled": true,
+      "financialyear": "2021-22",
+      "isRented": true
+    },
+    {
+      "tenant": "up.agra",
+      "enabled": true,
+      "financialyear": "2021-22",
+      "isRented": true
+    },
+    {
+      "tenant": "up.fatehpur",
+      "enabled": true,
+      "financialyear": "2021-22",
+      "isRented": true
+    },
+    {
+      "tenant": "up.hapur",
+      "enabled": true,
+      "financialyear": "2021-22",
+      "isRented": true
+    },
+    {
+      "tenant": "up.moradabad",
+      "enabled": true,
+      "financialyear": "2021-22",
+      "isRented": true
+    },
+    {
+      "tenant": "up.banda",
+      "enabled": true,
+      "financialyear": "2021-22",
+      "isRented": true
+    }
+  ]
+}

@@ -1,0 +1,1806 @@
+{
+  "tenantId": "up",
+  "moduleName": "tenant",
+  "reassessmentconfig": [
+    {
+      "tenant": [
+        "up.agra"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.agra"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.agra"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.agra"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.aligarh"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.aligarh"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.aligarh"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.aligarh"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.allahabad"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.allahabad"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.allahabad"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.allahabad"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.ambedkarnagar"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.ambedkarnagar"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.ambedkarnagar"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.ambedkarnagar"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.amethi"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.amethi"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.amethi"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.amethi"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.amroha"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.amroha"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.amroha"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.amroha"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.auraiya"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.auraiya"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.auraiya"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.auraiya"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.azamgarh"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.azamgarh"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.azamgarh"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.azamgarh"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.baghpat"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.baghpat"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.baghpat"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.baghpat"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.bahraich"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.bahraich"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.bahraich"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.bahraich"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.ballia"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.ballia"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.ballia"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.ballia"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.balrampur"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.balrampur"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.balrampur"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.balrampur"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.banda"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.banda"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.banda"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.banda"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.barabanki"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.barabanki"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.barabanki"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.barabanki"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.bareilly"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.bareilly"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.bareilly"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.bareilly"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.basti"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.basti"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.basti"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.basti"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.bhadohi"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.bhadohi"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.bhadohi"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.bhadohi"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.bijnor"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.bijnor"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.bijnor"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.bijnor"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.budaun"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.budaun"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.budaun"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.budaun"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.bulandshahr"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.bulandshahr"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.bulandshahr"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.bulandshahr"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.chandauli"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.chandauli"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.chandauli"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.chandauli"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.chitrakoot"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.chitrakoot"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.chitrakoot"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.chitrakoot"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.deoria"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.deoria"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.deoria"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.deoria"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.etah"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.etah"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.etah"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.etah"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.etawah"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.etawah"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.etawah"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.etawah"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.faizabad"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.faizabad"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.faizabad"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.faizabad"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.farrukhabad"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.farrukhabad"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.farrukhabad"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.farrukhabad"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.fatehpur"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.fatehpur"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.fatehpur"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.fatehpur"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.firozabad"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.firozabad"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.firozabad"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.firozabad"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.gautambudhha"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.gautambudhha"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.gautambudhha"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.gautambudhha"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.ghaziabad"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.ghaziabad"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.ghaziabad"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.ghaziabad"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.ghazipur"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.ghazipur"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.ghazipur"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.ghazipur"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.gonda"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.gonda"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.gonda"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.gonda"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.gorakhpur"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.gorakhpur"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.gorakhpur"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.gorakhpur"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.hamirpur"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.hamirpur"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.hamirpur"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.hamirpur"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.hapur"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.hapur"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.hapur"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.hapur"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.hardoi"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.hardoi"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.hardoi"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.hardoi"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.hathras"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.hathras"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.hathras"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.hathras"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.jalaun"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.jalaun"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.jalaun"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.jalaun"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.jaunpur"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.jaunpur"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.jaunpur"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.jaunpur"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.jhansi"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.jhansi"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.jhansi"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.jhansi"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.kannauj"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.kannauj"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.kannauj"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.kannauj"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.kanpurdehat"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.kanpurdehat"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.kanpurdehat"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.kanpurdehat"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.kanpurnagar"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.kanpurnagar"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.kanpurnagar"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.kanpurnagar"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.kasganj"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.kasganj"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.kasganj"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.kasganj"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.kaushambi"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.kaushambi"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.kaushambi"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.kaushambi"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.kushinagar"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.kushinagar"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.kushinagar"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.kushinagar"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.lakhimpur"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.lakhimpur"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.lakhimpur"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.lakhimpur"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.lalitpur"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.lalitpur"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.lalitpur"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.lalitpur"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.lucknow"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.lucknow"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.lucknow"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.lucknow"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.maharajganj"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.maharajganj"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.maharajganj"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.maharajganj"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.mahoba"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.mahoba"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.mahoba"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.mahoba"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.mainpuri"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.mainpuri"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.mainpuri"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.mainpuri"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.mathura"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.mathura"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.mathura"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.mathura"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.mau"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.mau"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.mau"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.mau"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.meerut"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.meerut"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.meerut"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.meerut"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.mirzapur"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.mirzapur"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.mirzapur"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.mirzapur"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.moradabad"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.moradabad"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.moradabad"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.moradabad"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.muzaffarnagar"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.muzaffarnagar"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.muzaffarnagar"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.muzaffarnagar"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.pilibhit"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.pilibhit"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.pilibhit"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.pilibhit"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.pratapgarh"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.pratapgarh"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.pratapgarh"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.pratapgarh"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.raebareli"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.raebareli"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.raebareli"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.raebareli"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.rampur"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.rampur"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.rampur"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.rampur"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.saharanpur"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.saharanpur"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.saharanpur"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.saharanpur"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.sambhal"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.sambhal"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.sambhal"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.sambhal"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.santkabirnagar"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.santkabirnagar"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.santkabirnagar"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.santkabirnagar"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.shahjahanpur"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.shahjahanpur"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.shahjahanpur"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.shahjahanpur"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.shamli"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.shamli"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.shamli"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.shamli"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.shravasti"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.shravasti"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.shravasti"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.shravasti"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.siddharthnagar"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.siddharthnagar"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.siddharthnagar"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.siddharthnagar"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.sitapur"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.sitapur"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.sitapur"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.sitapur"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.sonbhadra"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.sonbhadra"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.sonbhadra"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.sonbhadra"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.sultanpur"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.sultanpur"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.sultanpur"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.sultanpur"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.unnao"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.unnao"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.unnao"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.unnao"
+      ],
+      "financialyear": "2024-25"
+    },
+    {
+      "tenant": [
+        "up.varanasi"
+      ],
+      "financialyear": "2021-22"
+    },
+    {
+      "tenant": [
+        "up.varanasi"
+      ],
+      "financialyear": "2022-23"
+    },
+    {
+      "tenant": [
+        "up.varanasi"
+      ],
+      "financialyear": "2023-24"
+    },
+    {
+      "tenant": [
+        "up.varanasi"
+      ],
+      "financialyear": "2024-25"
+    }
+  ]
+}

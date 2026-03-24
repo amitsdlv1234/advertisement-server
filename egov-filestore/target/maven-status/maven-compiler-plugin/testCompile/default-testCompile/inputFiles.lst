@@ -1,0 +1,13 @@
+/home/rupendra-jaiswal/Downloads/UpyogSetup/FSM-Backend/UPYOG/core-services/egov-filestore/src/test/java/org/egov/filestore/web/contract/ResponseFactoryTest.java
+/home/rupendra-jaiswal/Downloads/UpyogSetup/FSM-Backend/UPYOG/core-services/egov-filestore/src/test/java/org/egov/filestore/web/controller/StorageControllerTest.java
+/home/rupendra-jaiswal/Downloads/UpyogSetup/FSM-Backend/UPYOG/core-services/egov-filestore/src/test/java/org/egov/filestore/domain/service/StorageServiceTest.java
+/home/rupendra-jaiswal/Downloads/UpyogSetup/FSM-Backend/UPYOG/core-services/egov-filestore/src/test/java/org/egov/filestore/domain/model/ArtifactTest.java
+/home/rupendra-jaiswal/Downloads/UpyogSetup/FSM-Backend/UPYOG/core-services/egov-filestore/src/test/java/org/egov/filestore/persistence/entity/ArtifactTest.java
+/home/rupendra-jaiswal/Downloads/UpyogSetup/FSM-Backend/UPYOG/core-services/egov-filestore/src/test/java/org/egov/filestore/domain/model/FileInfoTest.java
+/home/rupendra-jaiswal/Downloads/UpyogSetup/FSM-Backend/UPYOG/core-services/egov-filestore/src/test/java/org/egov/filestore/utils/StorageUtilTest.java
+/home/rupendra-jaiswal/Downloads/UpyogSetup/FSM-Backend/UPYOG/core-services/egov-filestore/src/test/java/org/egov/filestore/domain/service/IdGeneratorServiceTest.java
+/home/rupendra-jaiswal/Downloads/UpyogSetup/FSM-Backend/UPYOG/core-services/egov-filestore/src/test/java/org/egov/filestore/persistence/repository/ArtifactRepositoryTest.java
+/home/rupendra-jaiswal/Downloads/UpyogSetup/FSM-Backend/UPYOG/core-services/egov-filestore/src/test/java/org/egov/filestore/domain/model/FileLocationTest.java
+/home/rupendra-jaiswal/Downloads/UpyogSetup/FSM-Backend/UPYOG/core-services/egov-filestore/src/test/java/org/egov/filestore/TestConfiguration.java
+/home/rupendra-jaiswal/Downloads/UpyogSetup/FSM-Backend/UPYOG/core-services/egov-filestore/src/test/java/org/egov/filestore/repository/impl/minio/MinioRepositoryTest.java
+/home/rupendra-jaiswal/Downloads/UpyogSetup/FSM-Backend/UPYOG/core-services/egov-filestore/src/test/java/org/egov/filestore/repository/impl/AzureBlobStorageImplTest.java

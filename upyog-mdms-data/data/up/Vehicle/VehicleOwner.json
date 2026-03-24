@@ -1,0 +1,15 @@
+{
+    "tenantId": "up",
+    "moduleName": "Vehicle",
+    "VehicleOwner": [{
+            "name": "Government",
+            "code": "Government",
+            "active": true
+        },
+        {
+            "name": "Private",
+            "code": "Private",
+            "active": true
+        }
+    ]
+}

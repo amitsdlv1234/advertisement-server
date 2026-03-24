@@ -1,0 +1,154 @@
+{
+  "tenantId": "up",
+  "moduleName": "VehicleLicense",
+  "BusinessService": [
+    {
+	  "tenantId": "up",
+      "businessService": "VEHICLE_LICENSE",
+      "business": "vehiclelicense",
+      "states": [
+        {
+          "state": "APPLIED",
+          "applicationStatus": "APPLIED",
+          "docUploadRequired": true,
+          "isStartState": true,
+          "actions": [
+            {
+              "action": "SUBMIT",
+              "nextState": "PENDING_VERIFICATION",
+              "roles": ["FSM_DSO","ULB_OPERATOR"]
+            }
+          ]
+        },
+        {
+          "state": "PENDING_VERIFICATION",
+          "applicationStatus": "UNDER_VERIFICATION",
+          "actions": [
+            {
+              "action": "RAISE_OBJECTION",
+              "nextState": "CORRECTION_REQUIRED",
+              "roles": ["ULBEO"]
+            },
+            {
+              "action": "REJECT",
+              "nextState": "REJECTED",
+              "roles": ["ULBEO"]
+            },
+            {
+              "action": "APPROVE",
+              "nextState": "PENDING_FITNESS",
+              "roles": ["ULBEO"]
+            }
+          ]
+        },
+        {
+          "state": "CORRECTION_REQUIRED",
+          "applicationStatus": "CORRECTION_REQUIRED",
+          "actions": [
+            {
+              "action": "RESUBMIT",
+              "nextState": "PENDING_VERIFICATION",
+              "roles": ["FSM_DSO","ULB_OPERATOR"]
+            }
+          ]
+        },
+        {
+          "state": "PENDING_FITNESS",
+          "applicationStatus": "FITNESS_INSPECTION",
+          "actions": [
+            {
+              "action": "APPROVE_FITNESS",
+              "nextState": "PENDING_EO_APPROVAL",
+              "roles": ["ULBEO"]
+            },
+			{
+              "action": "RAISE_OBJECTION",
+              "nextState": "CORRECTION_REQUIRED",
+              "roles": ["ULBEO"]
+            },
+            {
+              "action": "REJECT",
+              "nextState": "REJECTED",
+              "roles": ["ULBEO"]
+            }
+          ]
+        },
+		 {
+          "state": "CORRECTION_REQUIRED",
+          "applicationStatus": "CORRECTION_REQUIRED",
+          "actions": [
+            {
+              "action": "RESUBMIT",
+              "nextState": "PENDING_FITNESS",
+              "roles": ["ULBEO"]
+            }
+          ]
+        },
+        {
+          "state": "PENDING_EO_APPROVAL",
+          "applicationStatus": "AWAITING_EO_APPROVAL",
+          "actions": [
+            {
+              "action": "APPROVE",
+              "nextState": "PENDING_PHOTO_UPLOAD",
+              "roles": ["ULBEO"]
+            },
+            {
+              "action": "REJECT",
+              "nextState": "REJECTED",
+              "roles": ["ULBEO"]
+            }
+          ]
+        },
+        {
+          "state": "PENDING_PHOTO_UPLOAD",
+          "applicationStatus": "AWAITING_VEHICLE_PHOTO",
+          "actions": [
+            {
+              "action": "UPLOAD_PHOTO",
+              "nextState": "PHOTO_VERIFICATION",
+              "roles": ["FSM_DSO","ULB_OPERATOR"]
+            }
+          ]
+        },
+        {
+          "state": "PHOTO_VERIFICATION",
+          "applicationStatus": "PHOTO_UNDER_VERIFICATION",
+          "actions": [
+            {
+              "action": "APPROVE_PHOTO",
+              "nextState": "LICENSED",
+              "roles": ["ULBEO"]
+            },
+            {
+              "action": "REJECT_PHOTO",
+              "nextState": "PENDING_PHOTO_UPLOAD",
+              "roles": ["ULBEO"]
+            }
+          ]
+        },
+        {
+          "state": "LICENSED",
+          "applicationStatus": "APPROVED",
+          "isTerminateState": true,
+          "actions": [
+            {
+              "action": "DOWNLOAD_LICENSE",
+              "roles": ["FSM_DSO","ULB_OPERATOR","ULBEO","DNO"]
+            },
+            {
+              "action": "RENEW",
+              "nextState": "PENDING_VERIFICATION",
+              "roles": ["FSM_DSO","ULB_OPERATOR"]
+            }
+          ]
+        },
+        {
+          "state": "REJECTED",
+          "applicationStatus": "REJECTED",
+          "isTerminateState": true
+        }
+      ]
+    }
+  ]
+}

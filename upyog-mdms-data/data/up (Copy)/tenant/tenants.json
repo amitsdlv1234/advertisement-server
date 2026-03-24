@@ -1,0 +1,1936 @@
+{
+  "tenantId": "up",
+  "moduleName": "tenant",
+  "tenants": [
+    {
+      "code": "up.sitapur",
+      "name": "Sitapur",
+      "description": "Sitapur FSTP",
+      "pincode": [
+        261001
+      ],
+      "logoId": "https://in-egov-assets.s3.ap-south-1.amazonaws.com/in.citya/logo.png",
+      "imageId": null,
+      "domainUrl": "https://www.upyog.niua.org",
+      "type": "CITY",
+      "twitterUrl": null,
+      "facebookUrl": null,
+      "emailId": "sitapur@up.gov.in",
+      "OfficeTimings": {
+        "Mon - Fri": "9.00 AM - 6.00 PM"
+      },
+      "isPopular": true,
+      "city": {
+        "name": "Sitapur",
+        "localName": null,
+        "districtCode": "SITAPUR",
+        "districtName": null,
+        "districtTenantCode": "up.sitapur",
+        "regionName": null,
+        "ulbGrade": "Nagar Palika",
+        "longitude": 78.01,
+        "latitude": 29.01,
+        "shapeFileLocation": null,
+        "captcha": null,
+        "code": "101",
+        "ddrName": "DDR Sitapur"
+      },
+      "address": "Sitapur Municipal Corporation",
+      "contactNumber": "052101-123456",
+      "helpLineNumber": "052101-654321"
+    },
+    {
+      "code": "up.lakhimpur",
+      "name": "Lakhimpur",
+      "description": "Lakhimpur FSTP",
+      "pincode": [
+        262701
+      ],
+      "logoId": "https://in-egov-assets.s3.ap-south-1.amazonaws.com/in.citya/logo.png",
+      "imageId": null,
+      "domainUrl": "https://www.upyog.niua.org",
+      "type": "CITY",
+      "twitterUrl": null,
+      "facebookUrl": null,
+      "emailId": "lakhimpur@up.gov.in",
+      "OfficeTimings": {
+        "Mon - Fri": "9.00 AM - 6.00 PM"
+      },
+      "isPopular": true,
+      "city": {
+        "name": "Lakhimpur",
+        "localName": null,
+        "districtCode": "LAKHIMPUR",
+        "districtName": null,
+        "districtTenantCode": "up.lakhimpur",
+        "regionName": null,
+        "ulbGrade": "Nagar Palika",
+        "longitude": 78.02,
+        "latitude": 29.02,
+        "shapeFileLocation": null,
+        "captcha": null,
+        "code": "102",
+        "ddrName": "DDR Lakhimpur"
+      },
+      "address": "Lakhimpur Municipal Corporation",
+      "contactNumber": "052102-123456",
+      "helpLineNumber": "052102-654321"
+    },
+    {
+      "code": "up.sultanpur",
+      "name": "Sultanpur",
+      "description": "Sultanpur Co-treatment",
+      "pincode": [
+        228001
+      ],
+      "logoId": "https://in-egov-assets.s3.ap-south-1.amazonaws.com/in.citya/logo.png",
+      "imageId": null,
+      "domainUrl": "https://www.upyog.niua.org",
+      "type": "CITY",
+      "twitterUrl": null,
+      "facebookUrl": null,
+      "emailId": "sultanpur@up.gov.in",
+      "OfficeTimings": {
+        "Mon - Fri": "9.00 AM - 6.00 PM"
+      },
+      "isPopular": true,
+      "city": {
+        "name": "Sultanpur",
+        "localName": null,
+        "districtCode": "SULTANPUR",
+        "districtName": null,
+        "districtTenantCode": "up.sultanpur",
+        "regionName": null,
+        "ulbGrade": "Nagar Palika",
+        "longitude": 78.03,
+        "latitude": 29.03,
+        "shapeFileLocation": null,
+        "captcha": null,
+        "code": "103",
+        "ddrName": "DDR Sultanpur"
+      },
+      "address": "Sultanpur Municipal Corporation",
+      "contactNumber": "052103-123456",
+      "helpLineNumber": "052103-654321"
+    },
+    {
+      "code": "up.ghaziabad",
+      "name": "Ghaziabad",
+      "description": "Ghaziabad Co-treatment",
+      "pincode": [
+        201001
+      ],
+      "logoId": "https://in-egov-assets.s3.ap-south-1.amazonaws.com/in.citya/logo.png",
+      "imageId": null,
+      "domainUrl": "https://www.upyog.niua.org",
+      "type": "CITY",
+      "twitterUrl": null,
+      "facebookUrl": null,
+      "emailId": "ghaziabad@up.gov.in",
+      "OfficeTimings": {
+        "Mon - Fri": "9.00 AM - 6.00 PM"
+      },
+      "isPopular": true,
+      "city": {
+        "name": "Ghaziabad",
+        "localName": null,
+        "districtCode": "GHAZIABAD",
+        "districtName": null,
+        "districtTenantCode": "up.ghaziabad",
+        "regionName": null,
+        "ulbGrade": "Municipal Corporation",
+        "longitude": 78.04,
+        "latitude": 29.04,
+        "shapeFileLocation": null,
+        "captcha": null,
+        "code": "104",
+        "ddrName": "DDR Ghaziabad"
+      },
+      "address": "Ghaziabad Municipal Corporation",
+      "contactNumber": "052104-123456",
+      "helpLineNumber": "052104-654321"
+    },
+    
+    {
+      "code": "up.hapur",
+      "name": "Hapur",
+      "description": "Hapur FSTP",
+      "pincode": [
+        245101
+      ],
+      "logoId": "https://in-egov-assets.s3.ap-south-1.amazonaws.com/in.citya/logo.png",
+      "imageId": null,
+      "domainUrl": "https://www.upyog.niua.org",
+      "type": "CITY",
+      "twitterUrl": null,
+      "facebookUrl": null,
+      "emailId": "hapur@up.gov.in",
+      "OfficeTimings": {
+        "Mon - Fri": "9.00 AM - 6.00 PM"
+      },
+      "isPopular": true,
+      "city": {
+        "name": "Hapur",
+        "localName": null,
+        "districtCode": "HAPUR",
+        "districtName": null,
+        "districtTenantCode": "up.hapur",
+        "regionName": null,
+        "ulbGrade": "Nagar Palika",
+        "longitude": 78.06,
+        "latitude": 29.06,
+        "shapeFileLocation": null,
+        "captcha": null,
+        "code": "106",
+        "ddrName": "DDR Hapur"
+      },
+      "address": "Hapur Municipal Corporation",
+      "contactNumber": "052106-123456",
+      "helpLineNumber": "052106-654321"
+    },
+    {
+      "code": "up.banda",
+      "name": "Banda",
+      "description": "Banda FSTP",
+      "pincode": [
+        210001
+      ],
+      "logoId": "https://in-egov-assets.s3.ap-south-1.amazonaws.com/in.citya/logo.png",
+      "imageId": null,
+      "domainUrl": "https://www.upyog.niua.org",
+      "type": "CITY",
+      "twitterUrl": null,
+      "facebookUrl": null,
+      "emailId": "banda@up.gov.in",
+      "OfficeTimings": {
+        "Mon - Fri": "9.00 AM - 6.00 PM"
+      },
+      "isPopular": true,
+      "city": {
+        "name": "Banda",
+        "localName": null,
+        "districtCode": "BANDA",
+        "districtName": null,
+        "districtTenantCode": "up.banda",
+        "regionName": null,
+        "ulbGrade": "Nagar Palika",
+        "longitude": 78.07,
+        "latitude": 29.07,
+        "shapeFileLocation": null,
+        "captcha": null,
+        "code": "107",
+        "ddrName": "DDR Banda"
+      },
+      "address": "Banda Municipal Corporation",
+      "contactNumber": "052107-123456",
+      "helpLineNumber": "052107-654321"
+    },
+    {
+      "code": "up.fatehpur",
+      "name": "Fatehpur",
+      "description": "Fatehpur FSTP",
+      "pincode": [
+        212601
+      ],
+      "logoId": "https://in-egov-assets.s3.ap-south-1.amazonaws.com/in.citya/logo.png",
+      "imageId": null,
+      "domainUrl": "https://www.upyog.niua.org",
+      "type": "CITY",
+      "twitterUrl": null,
+      "facebookUrl": null,
+      "emailId": "fatehpur@up.gov.in",
+      "OfficeTimings": {
+        "Mon - Fri": "9.00 AM - 6.00 PM"
+      },
+      "isPopular": true,
+      "city": {
+        "name": "Fatehpur",
+        "localName": null,
+        "districtCode": "FATEHPUR",
+        "districtName": null,
+        "districtTenantCode": "up.fatehpur",
+        "regionName": null,
+        "ulbGrade": "Nagar Palika",
+        "longitude": 78.08,
+        "latitude": 29.08,
+        "shapeFileLocation": null,
+        "captcha": null,
+        "code": "108",
+        "ddrName": "DDR Fatehpur"
+      },
+      "address": "Fatehpur Municipal Corporation",
+      "contactNumber": "052108-123456",
+      "helpLineNumber": "052108-654321"
+    },
+    {
+      "code": "up.prayagraj",
+      "name": "Prayagraj",
+      "description": "Prayagraj Co-treatment",
+      "pincode": [
+        211001
+      ],
+      "logoId": "https://in-egov-assets.s3.ap-south-1.amazonaws.com/in.citya/logo.png",
+      "imageId": null,
+      "domainUrl": "https://www.upyog.niua.org",
+      "type": "CITY",
+      "twitterUrl": null,
+      "facebookUrl": null,
+      "emailId": "prayagraj@up.gov.in",
+      "OfficeTimings": {
+        "Mon - Fri": "9.00 AM - 6.00 PM"
+      },
+      "isPopular": true,
+      "city": {
+        "name": "Prayagraj",
+        "localName": null,
+        "districtCode": "PRAYAGRAJ",
+        "districtName": null,
+        "districtTenantCode": "up.prayagraj",
+        "regionName": null,
+        "ulbGrade": "Municipal Corporation",
+        "longitude": 78.09,
+        "latitude": 29.09,
+        "shapeFileLocation": null,
+        "captcha": null,
+        "code": "109",
+        "ddrName": "DDR Prayagraj"
+      },
+      "address": "Prayagraj Municipal Corporation",
+      "contactNumber": "052109-123456",
+      "helpLineNumber": "052109-654321"
+    },
+   
+    {
+      "code": "up.bahraich",
+      "name": "Bahraich",
+      "description": "Bahraich FSTP",
+      "pincode": [
+        271801
+      ],
+      "logoId": "https://in-egov-assets.s3.ap-south-1.amazonaws.com/in.citya/logo.png",
+      "imageId": null,
+      "domainUrl": "https://www.upyog.niua.org",
+      "type": "CITY",
+      "twitterUrl": null,
+      "facebookUrl": null,
+      "emailId": "bahraich@up.gov.in",
+      "OfficeTimings": {
+        "Mon - Fri": "9.00 AM - 6.00 PM"
+      },
+      "isPopular": true,
+      "city": {
+        "name": "Bahraich",
+        "localName": null,
+        "districtCode": "BAHRAICH",
+        "districtName": null,
+        "districtTenantCode": "up.bahraich",
+        "regionName": null,
+        "ulbGrade": "Nagar Palika",
+        "longitude": 78.11,
+        "latitude": 29.11,
+        "shapeFileLocation": null,
+        "captcha": null,
+        "code": "111",
+        "ddrName": "DDR Bahraich"
+      },
+      "address": "Bahraich Municipal Corporation",
+      "contactNumber": "052111-123456",
+      "helpLineNumber": "052111-654321"
+    },
+    {
+      "code": "up.jaunpur",
+      "name": "Jaunpur",
+      "description": "Jaunpur FSTP",
+      "pincode": [
+        222001
+      ],
+      "logoId": "https://in-egov-assets.s3.ap-south-1.amazonaws.com/in.citya/logo.png",
+      "imageId": null,
+      "domainUrl": "https://www.upyog.niua.org",
+      "type": "CITY",
+      "twitterUrl": null,
+      "facebookUrl": null,
+      "emailId": "jaunpur@up.gov.in",
+      "OfficeTimings": {
+        "Mon - Fri": "9.00 AM - 6.00 PM"
+      },
+      "isPopular": true,
+      "city": {
+        "name": "Jaunpur",
+        "localName": null,
+        "districtCode": "JAUNPUR",
+        "districtName": null,
+        "districtTenantCode": "up.jaunpur",
+        "regionName": null,
+        "ulbGrade": "Nagar Palika",
+        "longitude": 78.12,
+        "latitude": 29.12,
+        "shapeFileLocation": null,
+        "captcha": null,
+        "code": "112",
+        "ddrName": "DDR Jaunpur"
+      },
+      "address": "Jaunpur Municipal Corporation",
+      "contactNumber": "052112-123456",
+      "helpLineNumber": "052112-654321"
+    },
+    {
+      "code": "up.pilibhit",
+      "name": "Pilibhit",
+      "description": "Pilibhit FSTP",
+      "pincode": [
+        262001
+      ],
+      "logoId": "https://in-egov-assets.s3.ap-south-1.amazonaws.com/in.citya/logo.png",
+      "imageId": null,
+      "domainUrl": "https://www.upyog.niua.org",
+      "type": "CITY",
+      "twitterUrl": null,
+      "facebookUrl": null,
+      "emailId": "pilibhit@up.gov.in",
+      "OfficeTimings": {
+        "Mon - Fri": "9.00 AM - 6.00 PM"
+      },
+      "isPopular": true,
+      "city": {
+        "name": "Pilibhit",
+        "localName": null,
+        "districtCode": "PILIBHIT",
+        "districtName": null,
+        "districtTenantCode": "up.pilibhit",
+        "regionName": null,
+        "ulbGrade": "Nagar Palika",
+        "longitude": 78.13,
+        "latitude": 29.13,
+        "shapeFileLocation": null,
+        "captcha": null,
+        "code": "113",
+        "ddrName": "DDR Pilibhit"
+      },
+      "address": "Pilibhit Municipal Corporation",
+      "contactNumber": "052113-123456",
+      "helpLineNumber": "052113-654321"
+    },
+    {
+      "code": "up.ayodhya",
+      "name": "Ayodhya",
+      "description": "Ayodhya FSTP",
+      "pincode": [
+        224001
+      ],
+      "logoId": "https://in-egov-assets.s3.ap-south-1.amazonaws.com/in.citya/logo.png",
+      "imageId": null,
+      "domainUrl": "https://www.upyog.niua.org",
+      "type": "CITY",
+      "twitterUrl": null,
+      "facebookUrl": null,
+      "emailId": "ayodhya@up.gov.in",
+      "OfficeTimings": {
+        "Mon - Fri": "9.00 AM - 6.00 PM"
+      },
+      "isPopular": true,
+      "city": {
+        "name": "Ayodhya",
+        "localName": null,
+        "districtCode": "AYODHYA",
+        "districtName": null,
+        "districtTenantCode": "up.ayodhya",
+        "regionName": null,
+        "ulbGrade": "Municipal Corporation",
+        "longitude": 78.14,
+        "latitude": 29.14,
+        "shapeFileLocation": null,
+        "captcha": null,
+        "code": "114",
+        "ddrName": "DDR Ayodhya"
+      },
+      "address": "Ayodhya Municipal Corporation",
+      "contactNumber": "052114-123456",
+      "helpLineNumber": "052114-654321"
+    },
+    
+    {
+      "code": "up.basti",
+      "name": "Basti",
+      "description": "Basti FSTP",
+      "pincode": [
+        272001
+      ],
+      "logoId": "https://in-egov-assets.s3.ap-south-1.amazonaws.com/in.citya/logo.png",
+      "imageId": null,
+      "domainUrl": "https://www.upyog.niua.org",
+      "type": "CITY",
+      "twitterUrl": null,
+      "facebookUrl": null,
+      "emailId": "basti@up.gov.in",
+      "OfficeTimings": {
+        "Mon - Fri": "9.00 AM - 6.00 PM"
+      },
+      "isPopular": true,
+      "city": {
+        "name": "Basti",
+        "localName": null,
+        "districtCode": "BASTI",
+        "districtName": null,
+        "districtTenantCode": "up.basti",
+        "regionName": null,
+        "ulbGrade": "Nagar Palika",
+        "longitude": 78.16,
+        "latitude": 29.16,
+        "shapeFileLocation": null,
+        "captcha": null,
+        "code": "116",
+        "ddrName": "DDR Basti"
+      },
+      "address": "Basti Municipal Corporation",
+      "contactNumber": "052116-123456",
+      "helpLineNumber": "052116-654321"
+    },
+    {
+      "code": "up.deoria",
+      "name": "Deoria",
+      "description": "Deoria FSTP",
+      "pincode": [
+        274001
+      ],
+      "logoId": "https://in-egov-assets.s3.ap-south-1.amazonaws.com/in.citya/logo.png",
+      "imageId": null,
+      "domainUrl": "https://www.upyog.niua.org",
+      "type": "CITY",
+      "twitterUrl": null,
+      "facebookUrl": null,
+      "emailId": "deoria@up.gov.in",
+      "OfficeTimings": {
+        "Mon - Fri": "9.00 AM - 6.00 PM"
+      },
+      "isPopular": true,
+      "city": {
+        "name": "Deoria",
+        "localName": null,
+        "districtCode": "DEORIA",
+        "districtName": null,
+        "districtTenantCode": "up.deoria",
+        "regionName": null,
+        "ulbGrade": "Nagar Palika",
+        "longitude": 78.17,
+        "latitude": 29.17,
+        "shapeFileLocation": null,
+        "captcha": null,
+        "code": "117",
+        "ddrName": "DDR Deoria"
+      },
+      "address": "Deoria Municipal Corporation",
+      "contactNumber": "052117-123456",
+      "helpLineNumber": "052117-654321"
+    },
+    {
+      "code": "up.gonda",
+      "name": "Gonda",
+      "description": "Gonda FSTP",
+      "pincode": [
+        271001
+      ],
+      "logoId": "https://in-egov-assets.s3.ap-south-1.amazonaws.com/in.citya/logo.png",
+      "imageId": null,
+      "domainUrl": "https://www.upyog.niua.org",
+      "type": "CITY",
+      "twitterUrl": null,
+      "facebookUrl": null,
+      "emailId": "gonda@up.gov.in",
+      "OfficeTimings": {
+        "Mon - Fri": "9.00 AM - 6.00 PM"
+      },
+      "isPopular": true,
+      "city": {
+        "name": "Gonda",
+        "localName": null,
+        "districtCode": "GONDA",
+        "districtName": null,
+        "districtTenantCode": "up.gonda",
+        "regionName": null,
+        "ulbGrade": "Nagar Palika",
+        "longitude": 78.18,
+        "latitude": 29.18,
+        "shapeFileLocation": null,
+        "captcha": null,
+        "code": "118",
+        "ddrName": "DDR Gonda"
+      },
+      "address": "Gonda Municipal Corporation",
+      "contactNumber": "052118-123456",
+      "helpLineNumber": "052118-654321"
+    },
+    {
+      "code": "up.maunath_bhanjan",
+      "name": "Maunath Bhanjan",
+      "description": "Maunath Bhanjan FSTP",
+      "pincode": [
+        275101
+      ],
+      "logoId": "https://in-egov-assets.s3.ap-south-1.amazonaws.com/in.citya/logo.png",
+      "imageId": null,
+      "domainUrl": "https://www.upyog.niua.org",
+      "type": "CITY",
+      "twitterUrl": null,
+      "facebookUrl": null,
+      "emailId": "maunath_bhanjan@up.gov.in",
+      "OfficeTimings": {
+        "Mon - Fri": "9.00 AM - 6.00 PM"
+      },
+      "isPopular": true,
+      "city": {
+        "name": "Maunath Bhanjan",
+        "localName": null,
+        "districtCode": "MAUNATH_BHANJAN",
+        "districtName": null,
+        "districtTenantCode": "up.maunath_bhanjan",
+        "regionName": null,
+        "ulbGrade": "Nagar Palika",
+        "longitude": 78.19,
+        "latitude": 29.19,
+        "shapeFileLocation": null,
+        "captcha": null,
+        "code": "119",
+        "ddrName": "DDR Maunath Bhanjan"
+      },
+      "address": "Maunath Bhanjan Municipal Corporation",
+      "contactNumber": "052119-123456",
+      "helpLineNumber": "052119-654321"
+    },
+    {
+      "code": "up.varanasi",
+      "name": "Varanasi",
+      "description": "Varanasi Co-Treatment",
+      "pincode": [
+        221001
+      ],
+      "logoId": "https://in-egov-assets.s3.ap-south-1.amazonaws.com/in.citya/logo.png",
+      "imageId": null,
+      "domainUrl": "https://www.upyog.niua.org",
+      "type": "CITY",
+      "twitterUrl": null,
+      "facebookUrl": null,
+      "emailId": "varanasi@up.gov.in",
+      "OfficeTimings": {
+        "Mon - Fri": "9.00 AM - 6.00 PM"
+      },
+      "isPopular": true,
+      "city": {
+        "name": "Varanasi",
+        "localName": null,
+        "districtCode": "VARANASI",
+        "districtName": null,
+        "districtTenantCode": "up.varanasi",
+        "regionName": null,
+        "ulbGrade": "Municipal Corporation",
+        "longitude": 78.2,
+        "latitude": 29.2,
+        "shapeFileLocation": null,
+        "captcha": null,
+        "code": "120",
+        "ddrName": "DDR Varanasi"
+      },
+      "address": "Varanasi Municipal Corporation",
+      "contactNumber": "052120-123456",
+      "helpLineNumber": "052120-654321"
+    },
+    {
+      "code": "up.mirzapur",
+      "name": "Mirzapur",
+      "description": "Mirzapur Co-Treatment",
+      "pincode": [
+        231001
+      ],
+      "logoId": "https://in-egov-assets.s3.ap-south-1.amazonaws.com/in.citya/logo.png",
+      "imageId": null,
+      "domainUrl": "https://www.upyog.niua.org",
+      "type": "CITY",
+      "twitterUrl": null,
+      "facebookUrl": null,
+      "emailId": "mirzapur@up.gov.in",
+      "OfficeTimings": {
+        "Mon - Fri": "9.00 AM - 6.00 PM"
+      },
+      "isPopular": true,
+      "city": {
+        "name": "Mirzapur",
+        "localName": null,
+        "districtCode": "MIRZAPUR",
+        "districtName": null,
+        "districtTenantCode": "up.mirzapur",
+        "regionName": null,
+        "ulbGrade": "Nagar Palika",
+        "longitude": 78.21,
+        "latitude": 29.21,
+        "shapeFileLocation": null,
+        "captcha": null,
+        "code": "121",
+        "ddrName": "DDR Mirzapur"
+      },
+      "address": "Mirzapur Municipal Corporation",
+      "contactNumber": "052121-123456",
+      "helpLineNumber": "052121-654321"
+    },
+    {
+      "code": "up.gorakhpur",
+      "name": "Gorakhpur",
+      "description": "Gorakhpur Co-Treatment",
+      "pincode": [
+        273001
+      ],
+      "logoId": "https://in-egov-assets.s3.ap-south-1.amazonaws.com/in.citya/logo.png",
+      "imageId": null,
+      "domainUrl": "https://www.upyog.niua.org",
+      "type": "CITY",
+      "twitterUrl": null,
+      "facebookUrl": null,
+      "emailId": "gorakhpur@up.gov.in",
+      "OfficeTimings": {
+        "Mon - Fri": "9.00 AM - 6.00 PM"
+      },
+      "isPopular": true,
+      "city": {
+        "name": "Gorakhpur",
+        "localName": null,
+        "districtCode": "GORAKHPUR",
+        "districtName": null,
+        "districtTenantCode": "up.gorakhpur",
+        "regionName": null,
+        "ulbGrade": "Municipal Corporation",
+        "longitude": 78.22,
+        "latitude": 29.22,
+        "shapeFileLocation": null,
+        "captcha": null,
+        "code": "122",
+        "ddrName": "DDR Gorakhpur"
+      },
+      "address": "Gorakhpur Municipal Corporation",
+      "contactNumber": "052122-123456",
+      "helpLineNumber": "052122-654321"
+    },
+    {
+      "code": "up.azamgarh",
+      "name": "Azamgarh",
+      "description": "Azamgarh FSTP",
+      "pincode": [
+        276001
+      ],
+      "logoId": "https://in-egov-assets.s3.ap-south-1.amazonaws.com/in.citya/logo.png",
+      "imageId": null,
+      "domainUrl": "https://www.upyog.niua.org",
+      "type": "CITY",
+      "twitterUrl": null,
+      "facebookUrl": null,
+      "emailId": "azamgarh@up.gov.in",
+      "OfficeTimings": {
+        "Mon - Fri": "9.00 AM - 6.00 PM"
+      },
+      "isPopular": true,
+      "city": {
+        "name": "Azamgarh",
+        "localName": null,
+        "districtCode": "AZAMGARH",
+        "districtName": null,
+        "districtTenantCode": "up.azamgarh",
+        "regionName": null,
+        "ulbGrade": "Nagar Palika",
+        "longitude": 78.23,
+        "latitude": 29.23,
+        "shapeFileLocation": null,
+        "captcha": null,
+        "code": "123",
+        "ddrName": "DDR Azamgarh"
+      },
+      "address": "Azamgarh Municipal Corporation",
+      "contactNumber": "052123-123456",
+      "helpLineNumber": "052123-654321"
+    },
+    {
+      "code": "up.raebareli",
+      "name": "Raebareli",
+      "description": "Raebareli FSTP",
+      "pincode": [
+        229001
+      ],
+      "logoId": "https://in-egov-assets.s3.ap-south-1.amazonaws.com/in.citya/logo.png",
+      "imageId": null,
+      "domainUrl": "https://www.upyog.niua.org",
+      "type": "CITY",
+      "twitterUrl": null,
+      "facebookUrl": null,
+      "emailId": "raebareli@up.gov.in",
+      "OfficeTimings": {
+        "Mon - Fri": "9.00 AM - 6.00 PM"
+      },
+      "isPopular": true,
+      "city": {
+        "name": "Raebareli",
+        "localName": null,
+        "districtCode": "RAEBARELI",
+        "districtName": null,
+        "districtTenantCode": "up.raebareli",
+        "regionName": null,
+        "ulbGrade": "Nagar Palika",
+        "longitude": 78.24,
+        "latitude": 29.24,
+        "shapeFileLocation": null,
+        "captcha": null,
+        "code": "124",
+        "ddrName": "DDR Raebareli"
+      },
+      "address": "Raebareli Municipal Corporation",
+      "contactNumber": "052124-123456",
+      "helpLineNumber": "052124-654321"
+    },
+    {
+      "code": "up.aligarh",
+      "name": "Aligarh",
+      "description": "Aligarh FSTP",
+      "pincode": [
+        202001
+      ],
+      "logoId": "https://in-egov-assets.s3.ap-south-1.amazonaws.com/in.citya/logo.png",
+      "imageId": null,
+      "domainUrl": "https://www.upyog.niua.org",
+      "type": "CITY",
+      "twitterUrl": null,
+      "facebookUrl": null,
+      "emailId": "aligarh@up.gov.in",
+      "OfficeTimings": {
+        "Mon - Fri": "9.00 AM - 6.00 PM"
+      },
+      "isPopular": true,
+      "city": {
+        "name": "Aligarh",
+        "localName": null,
+        "districtCode": "ALIGARH",
+        "districtName": null,
+        "districtTenantCode": "up.aligarh",
+        "regionName": null,
+        "ulbGrade": "Municipal Corporation",
+        "longitude": 78.25,
+        "latitude": 29.25,
+        "shapeFileLocation": null,
+        "captcha": null,
+        "code": "125",
+        "ddrName": "DDR Aligarh"
+      },
+      "address": "Aligarh Municipal Corporation",
+      "contactNumber": "052125-123456",
+      "helpLineNumber": "052125-654321"
+    },
+    {
+      "code": "up.lucknow",
+      "name": "Lucknow",
+      "description": "Lucknow Co-Treatment",
+      "pincode": [
+        226001
+      ],
+      "logoId": "https://in-egov-assets.s3.ap-south-1.amazonaws.com/in.citya/logo.png",
+      "imageId": null,
+      "domainUrl": "https://www.upyog.niua.org",
+      "type": "CITY",
+      "twitterUrl": null,
+      "facebookUrl": null,
+      "emailId": "lucknow@up.gov.in",
+      "OfficeTimings": {
+        "Mon - Fri": "9.00 AM - 6.00 PM"
+      },
+      "isPopular": true,
+      "city": {
+        "name": "Lucknow",
+        "localName": null,
+        "districtCode": "LUCKNOW",
+        "districtName": null,
+        "districtTenantCode": "up.lucknow",
+        "regionName": null,
+        "ulbGrade": "Municipal Corporation",
+        "longitude": 78.26,
+        "latitude": 29.26,
+        "shapeFileLocation": null,
+        "captcha": null,
+        "code": "126",
+        "ddrName": "DDR Lucknow"
+      },
+      "address": "Lucknow Municipal Corporation",
+      "contactNumber": "052126-123456",
+      "helpLineNumber": "052126-654321"
+    },
+    {
+      "code": "up.akbarpur",
+      "name": "Akbarpur",
+      "description": "Akbarpur FSTP",
+      "pincode": [
+        224201
+      ],
+      "logoId": "https://in-egov-assets.s3.ap-south-1.amazonaws.com/in.citya/logo.png",
+      "imageId": null,
+      "domainUrl": "https://www.upyog.niua.org",
+      "type": "CITY",
+      "twitterUrl": null,
+      "facebookUrl": null,
+      "emailId": "akbarpur@up.gov.in",
+      "OfficeTimings": {
+        "Mon - Fri": "9.00 AM - 6.00 PM"
+      },
+      "isPopular": true,
+      "city": {
+        "name": "Akbarpur",
+        "localName": null,
+        "districtCode": "AKBARPUR",
+        "districtName": null,
+        "districtTenantCode": "up.akbarpur",
+        "regionName": null,
+        "ulbGrade": "Nagar Palika",
+        "longitude": 78.27,
+        "latitude": 29.27,
+        "shapeFileLocation": null,
+        "captcha": null,
+        "code": "127",
+        "ddrName": "DDR Akbarpur"
+      },
+      "address": "Akbarpur Municipal Corporation",
+      "contactNumber": "052127-123456",
+      "helpLineNumber": "052127-654321"
+    },
+    {
+      "code": "up.hathras",
+      "name": "Hathras",
+      "description": "Hathras FSTP",
+      "pincode": [
+        204101
+      ],
+      "logoId": "https://in-egov-assets.s3.ap-south-1.amazonaws.com/in.citya/logo.png",
+      "imageId": null,
+      "domainUrl": "https://www.upyog.niua.org",
+      "type": "CITY",
+      "twitterUrl": null,
+      "facebookUrl": null,
+      "emailId": "hathras@up.gov.in",
+      "OfficeTimings": {
+        "Mon - Fri": "9.00 AM - 6.00 PM"
+      },
+      "isPopular": true,
+      "city": {
+        "name": "Hathras",
+        "localName": null,
+        "districtCode": "HATHRAS",
+        "districtName": null,
+        "districtTenantCode": "up.hathras",
+        "regionName": null,
+        "ulbGrade": "Nagar Palika",
+        "longitude": 78.28,
+        "latitude": 29.28,
+        "shapeFileLocation": null,
+        "captcha": null,
+        "code": "128",
+        "ddrName": "DDR Hathras"
+      },
+      "address": "Hathras Municipal Corporation",
+      "contactNumber": "052128-123456",
+      "helpLineNumber": "052128-654321"
+    },
+    {
+      "code": "up.mainpuri",
+      "name": "Mainpuri",
+      "description": "Mainpuri Co-Treatment",
+      "pincode": [
+        205001
+      ],
+      "logoId": "https://in-egov-assets.s3.ap-south-1.amazonaws.com/in.citya/logo.png",
+      "imageId": null,
+      "domainUrl": "https://www.upyog.niua.org",
+      "type": "CITY",
+      "twitterUrl": null,
+      "facebookUrl": null,
+      "emailId": "mainpuri@up.gov.in",
+      "OfficeTimings": {
+        "Mon - Fri": "9.00 AM - 6.00 PM"
+      },
+      "isPopular": true,
+      "city": {
+        "name": "Mainpuri",
+        "localName": null,
+        "districtCode": "MAINPURI",
+        "districtName": null,
+        "districtTenantCode": "up.mainpuri",
+        "regionName": null,
+        "ulbGrade": "Nagar Palika",
+        "longitude": 78.29,
+        "latitude": 29.29,
+        "shapeFileLocation": null,
+        "captcha": null,
+        "code": "129",
+        "ddrName": "DDR Mainpuri"
+      },
+      "address": "Mainpuri Municipal Corporation",
+      "contactNumber": "052129-123456",
+      "helpLineNumber": "052129-654321"
+    },
+    {
+      "code": "up.kanpur",
+      "name": "Kanpur",
+      "description": "Kanpur Co-Treatment",
+      "pincode": [
+        208001
+      ],
+      "logoId": "https://in-egov-assets.s3.ap-south-1.amazonaws.com/in.citya/logo.png",
+      "imageId": null,
+      "domainUrl": "https://www.upyog.niua.org",
+      "type": "CITY",
+      "twitterUrl": null,
+      "facebookUrl": null,
+      "emailId": "kanpur@up.gov.in",
+      "OfficeTimings": {
+        "Mon - Fri": "9.00 AM - 6.00 PM"
+      },
+      "isPopular": true,
+      "city": {
+        "name": "Kanpur",
+        "localName": null,
+        "districtCode": "KANPUR",
+        "districtName": null,
+        "districtTenantCode": "up.kanpur",
+        "regionName": null,
+        "ulbGrade": "Municipal Corporation",
+        "longitude": 78.3,
+        "latitude": 29.3,
+        "shapeFileLocation": null,
+        "captcha": null,
+        "code": "130",
+        "ddrName": "DDR Kanpur"
+      },
+      "address": "Kanpur Municipal Corporation",
+      "contactNumber": "052130-123456",
+      "helpLineNumber": "052130-654321"
+    },
+    {
+      "code": "up.badaun",
+      "name": "Badaun",
+      "description": "Badaun FSTP",
+      "pincode": [
+        243601
+      ],
+      "logoId": "https://in-egov-assets.s3.ap-south-1.amazonaws.com/in.citya/logo.png",
+      "imageId": null,
+      "domainUrl": "https://www.upyog.niua.org",
+      "type": "CITY",
+      "twitterUrl": null,
+      "facebookUrl": null,
+      "emailId": "badaun@up.gov.in",
+      "OfficeTimings": {
+        "Mon - Fri": "9.00 AM - 6.00 PM"
+      },
+      "isPopular": true,
+      "city": {
+        "name": "Badaun",
+        "localName": null,
+        "districtCode": "BADAUN",
+        "districtName": null,
+        "districtTenantCode": "up.badaun",
+        "regionName": null,
+        "ulbGrade": "Nagar Palika",
+        "longitude": 78.31,
+        "latitude": 29.31,
+        "shapeFileLocation": null,
+        "captcha": null,
+        "code": "131",
+        "ddrName": "DDR Badaun"
+      },
+      "address": "Badaun Municipal Corporation",
+      "contactNumber": "052131-123456",
+      "helpLineNumber": "052131-654321"
+    },
+    {
+      "code": "up.firozabad",
+      "name": "Firozabad",
+      "description": "Firozabad Co-Treatment",
+      "pincode": [
+        283203
+      ],
+      "logoId": "https://in-egov-assets.s3.ap-south-1.amazonaws.com/in.citya/logo.png",
+      "imageId": null,
+      "domainUrl": "https://www.upyog.niua.org",
+      "type": "CITY",
+      "twitterUrl": null,
+      "facebookUrl": null,
+      "emailId": "firozabad@up.gov.in",
+      "OfficeTimings": {
+        "Mon - Fri": "9.00 AM - 6.00 PM"
+      },
+      "isPopular": true,
+      "city": {
+        "name": "Firozabad",
+        "localName": null,
+        "districtCode": "FIROZABAD",
+        "districtName": null,
+        "districtTenantCode": "up.firozabad",
+        "regionName": null,
+        "ulbGrade": "Municipal Corporation",
+        "longitude": 78.32,
+        "latitude": 29.32,
+        "shapeFileLocation": null,
+        "captcha": null,
+        "code": "132",
+        "ddrName": "DDR Firozabad"
+      },
+      "address": "Firozabad Municipal Corporation",
+      "contactNumber": "052132-123456",
+      "helpLineNumber": "052132-654321"
+    },
+    {
+      "code": "up.sikhohabad",
+      "name": "Sikhohabad",
+      "description": "Sikhohabad FSTP",
+      "pincode": [
+        202001
+      ],
+      "logoId": "https://in-egov-assets.s3.ap-south-1.amazonaws.com/in.citya/logo.png",
+      "imageId": null,
+      "domainUrl": "https://www.upyog.niua.org",
+      "type": "CITY",
+      "twitterUrl": null,
+      "facebookUrl": null,
+      "emailId": "sikhohabad@up.gov.in",
+      "OfficeTimings": {
+        "Mon - Fri": "9.00 AM - 6.00 PM"
+      },
+      "isPopular": true,
+      "city": {
+        "name": "Sikhohabad",
+        "localName": null,
+        "districtCode": "SIKHOHABAD",
+        "districtName": null,
+        "districtTenantCode": "up.sikhohabad",
+        "regionName": null,
+        "ulbGrade": "Nagar Palika",
+        "longitude": 78.33,
+        "latitude": 29.33,
+        "shapeFileLocation": null,
+        "captcha": null,
+        "code": "133",
+        "ddrName": "DDR Sikhohabad"
+      },
+      "address": "Sikhohabad Municipal Corporation",
+      "contactNumber": "052133-123456",
+      "helpLineNumber": "052133-654321"
+    },
+    {
+      "code": "up.chandausi",
+      "name": "Chandausi",
+      "description": "Chandausi FSTP",
+      "pincode": [
+        202412
+      ],
+      "logoId": "https://in-egov-assets.s3.ap-south-1.amazonaws.com/in.citya/logo.png",
+      "imageId": null,
+      "domainUrl": "https://www.upyog.niua.org",
+      "type": "CITY",
+      "twitterUrl": null,
+      "facebookUrl": null,
+      "emailId": "chandausi@up.gov.in",
+      "OfficeTimings": {
+        "Mon - Fri": "9.00 AM - 6.00 PM"
+      },
+      "isPopular": true,
+      "city": {
+        "name": "Chandausi",
+        "localName": null,
+        "districtCode": "CHANDAUSI",
+        "districtName": null,
+        "districtTenantCode": "up.chandausi",
+        "regionName": null,
+        "ulbGrade": "Nagar Palika",
+        "longitude": 78.34,
+        "latitude": 29.34,
+        "shapeFileLocation": null,
+        "captcha": null,
+        "code": "134",
+        "ddrName": "DDR Chandausi"
+      },
+      "address": "Chandausi Municipal Corporation",
+      "contactNumber": "052134-123456",
+      "helpLineNumber": "052134-654321"
+    },
+    {
+      "code": "up.bijnor",
+      "name": "Bijnor",
+      "description": "Bijnor Co-Treatment",
+      "pincode": [
+        246701
+      ],
+      "logoId": "https://in-egov-assets.s3.ap-south-1.amazonaws.com/in.citya/logo.png",
+      "imageId": null,
+      "domainUrl": "https://www.upyog.niua.org",
+      "type": "CITY",
+      "twitterUrl": null,
+      "facebookUrl": null,
+      "emailId": "bijnor@up.gov.in",
+      "OfficeTimings": {
+        "Mon - Fri": "9.00 AM - 6.00 PM"
+      },
+      "isPopular": true,
+      "city": {
+        "name": "Bijnor",
+        "localName": null,
+        "districtCode": "BIJNOR",
+        "districtName": null,
+        "districtTenantCode": "up.bijnor",
+        "regionName": null,
+        "ulbGrade": "Nagar Palika",
+        "longitude": 78.35,
+        "latitude": 29.35,
+        "shapeFileLocation": null,
+        "captcha": null,
+        "code": "135",
+        "ddrName": "DDR Bijnor"
+      },
+      "address": "Bijnor Municipal Corporation",
+      "contactNumber": "052135-123456",
+      "helpLineNumber": "052135-654321"
+    },
+    {
+      "code": "up.saharanpur",
+      "name": "Saharanpur",
+      "description": "Saharanpur Co-Treatment",
+      "pincode": [
+        247001
+      ],
+      "logoId": "https://in-egov-assets.s3.ap-south-1.amazonaws.com/in.citya/logo.png",
+      "imageId": null,
+      "domainUrl": "https://www.upyog.niua.org",
+      "type": "CITY",
+      "twitterUrl": null,
+      "facebookUrl": null,
+      "emailId": "saharanpur@up.gov.in",
+      "OfficeTimings": {
+        "Mon - Fri": "9.00 AM - 6.00 PM"
+      },
+      "isPopular": true,
+      "city": {
+        "name": "Saharanpur",
+        "localName": null,
+        "districtCode": "SAHARANPUR",
+        "districtName": null,
+        "districtTenantCode": "up.saharanpur",
+        "regionName": null,
+        "ulbGrade": "Municipal Corporation",
+        "longitude": 78.36,
+        "latitude": 29.36,
+        "shapeFileLocation": null,
+        "captcha": null,
+        "code": "136",
+        "ddrName": "DDR Saharanpur"
+      },
+      "address": "Saharanpur Municipal Corporation",
+      "contactNumber": "052136-123456",
+      "helpLineNumber": "052136-654321"
+    },
+    {
+      "code": "up.amroha",
+      "name": "Amroha",
+      "description": "Amroha FSTP",
+      "pincode": [
+        244221
+      ],
+      "logoId": "https://in-egov-assets.s3.ap-south-1.amazonaws.com/in.citya/logo.png",
+      "imageId": null,
+      "domainUrl": "https://www.upyog.niua.org",
+      "type": "CITY",
+      "twitterUrl": null,
+      "facebookUrl": null,
+      "emailId": "amroha@up.gov.in",
+      "OfficeTimings": {
+        "Mon - Fri": "9.00 AM - 6.00 PM"
+      },
+      "isPopular": true,
+      "city": {
+        "name": "Amroha",
+        "localName": null,
+        "districtCode": "AMROHA",
+        "districtName": null,
+        "districtTenantCode": "up.amroha",
+        "regionName": null,
+        "ulbGrade": "Nagar Palika",
+        "longitude": 78.37,
+        "latitude": 29.37,
+        "shapeFileLocation": null,
+        "captcha": null,
+        "code": "137",
+        "ddrName": "DDR Amroha"
+      },
+      "address": "Amroha Municipal Corporation",
+      "contactNumber": "052137-123456",
+      "helpLineNumber": "052137-654321"
+    },
+    {
+      "code": "up.moradabad",
+      "name": "Moradabad",
+      "description": "Moradabad FSTP",
+      "pincode": [
+        244001
+      ],
+      "logoId": "https://in-egov-assets.s3.ap-south-1.amazonaws.com/in.citya/logo.png",
+      "imageId": null,
+      "domainUrl": "https://www.upyog.niua.org",
+      "type": "CITY",
+      "twitterUrl": null,
+      "facebookUrl": null,
+      "emailId": "moradabad@up.gov.in",
+      "OfficeTimings": {
+        "Mon - Fri": "9.00 AM - 6.00 PM"
+      },
+      "isPopular": true,
+      "city": {
+        "name": "Moradabad",
+        "localName": null,
+        "districtCode": "MORADABAD",
+        "districtName": null,
+        "districtTenantCode": "up.moradabad",
+        "regionName": null,
+        "ulbGrade": "Municipal Corporation",
+        "longitude": 78.38,
+        "latitude": 29.38,
+        "shapeFileLocation": null,
+        "captcha": null,
+        "code": "138",
+        "ddrName": "DDR Moradabad"
+      },
+      "address": "Moradabad Municipal Corporation",
+      "contactNumber": "052138-123456",
+      "helpLineNumber": "052138-654321"
+    },
+    {
+      "code": "up.rampur",
+      "name": "Rampur",
+      "description": "Rampur FSTP",
+      "pincode": [
+        244901
+      ],
+      "logoId": "https://in-egov-assets.s3.ap-south-1.amazonaws.com/in.citya/logo.png",
+      "imageId": null,
+      "domainUrl": "https://www.upyog.niua.org",
+      "type": "CITY",
+      "twitterUrl": null,
+      "facebookUrl": null,
+      "emailId": "rampur@up.gov.in",
+      "OfficeTimings": {
+        "Mon - Fri": "9.00 AM - 6.00 PM"
+      },
+      "isPopular": true,
+      "city": {
+        "name": "Rampur",
+        "localName": null,
+        "districtCode": "RAMPUR",
+        "districtName": null,
+        "districtTenantCode": "up.rampur",
+        "regionName": null,
+        "ulbGrade": "Nagar Palika",
+        "longitude": 78.39,
+        "latitude": 29.39,
+        "shapeFileLocation": null,
+        "captcha": null,
+        "code": "139",
+        "ddrName": "DDR Rampur"
+      },
+      "address": "Rampur Municipal Corporation",
+      "contactNumber": "052139-123456",
+      "helpLineNumber": "052139-654321"
+    },
+    {
+      "code": "up.shamli",
+      "name": "Shamli",
+      "description": "Shamli FSTP",
+      "pincode": [
+        247776
+      ],
+      "logoId": "https://in-egov-assets.s3.ap-south-1.amazonaws.com/in.citya/logo.png",
+      "imageId": null,
+      "domainUrl": "https://www.upyog.niua.org",
+      "type": "CITY",
+      "twitterUrl": null,
+      "facebookUrl": null,
+      "emailId": "shamli@up.gov.in",
+      "OfficeTimings": {
+        "Mon - Fri": "9.00 AM - 6.00 PM"
+      },
+      "isPopular": true,
+      "city": {
+        "name": "Shamli",
+        "localName": null,
+        "districtCode": "SHAMLI",
+        "districtName": null,
+        "districtTenantCode": "up.shamli",
+        "regionName": null,
+        "ulbGrade": "Nagar Palika",
+        "longitude": 78.4,
+        "latitude": 29.4,
+        "shapeFileLocation": null,
+        "captcha": null,
+        "code": "140",
+        "ddrName": "DDR Shamli"
+      },
+      "address": "Shamli Municipal Corporation",
+      "contactNumber": "052140-123456",
+      "helpLineNumber": "052140-654321"
+    },
+    {
+      "code": "up.baraut",
+      "name": "Baraut",
+      "description": "Baraut FSTP",
+      "pincode": [
+        250611
+      ],
+      "logoId": "https://in-egov-assets.s3.ap-south-1.amazonaws.com/in.citya/logo.png",
+      "imageId": null,
+      "domainUrl": "https://www.upyog.niua.org",
+      "type": "CITY",
+      "twitterUrl": null,
+      "facebookUrl": null,
+      "emailId": "baraut@up.gov.in",
+      "OfficeTimings": {
+        "Mon - Fri": "9.00 AM - 6.00 PM"
+      },
+      "isPopular": true,
+      "city": {
+        "name": "Baraut",
+        "localName": null,
+        "districtCode": "BARAUT",
+        "districtName": null,
+        "districtTenantCode": "up.baraut",
+        "regionName": null,
+        "ulbGrade": "Nagar Palika",
+        "longitude": 78.41,
+        "latitude": 29.41,
+        "shapeFileLocation": null,
+        "captcha": null,
+        "code": "141",
+        "ddrName": "DDR Baraut"
+      },
+      "address": "Baraut Municipal Corporation",
+      "contactNumber": "052141-123456",
+      "helpLineNumber": "052141-654321"
+    },
+    
+    {
+      "code": "up.muzaffarnagar",
+      "name": "Muzaffarnagar",
+      "description": "Muzaffarnagar Co-Treatment",
+      "pincode": [
+        251001
+      ],
+      "logoId": "https://in-egov-assets.s3.ap-south-1.amazonaws.com/in.citya/logo.png",
+      "imageId": null,
+      "domainUrl": "https://www.upyog.niua.org",
+      "type": "CITY",
+      "twitterUrl": null,
+      "facebookUrl": null,
+      "emailId": "muzaffarnagar@up.gov.in",
+      "OfficeTimings": {
+        "Mon - Fri": "9.00 AM - 6.00 PM"
+      },
+      "isPopular": true,
+      "city": {
+        "name": "Muzaffarnagar",
+        "localName": null,
+        "districtCode": "MUZAFFARNAGAR",
+        "districtName": null,
+        "districtTenantCode": "up.muzaffarnagar",
+        "regionName": null,
+        "ulbGrade": "Nagar Palika",
+        "longitude": 78.43,
+        "latitude": 29.43,
+        "shapeFileLocation": null,
+        "captcha": null,
+        "code": "143",
+        "ddrName": "DDR Muzaffarnagar"
+      },
+      "address": "Muzaffarnagar Municipal Corporation",
+      "contactNumber": "052143-123456",
+      "helpLineNumber": "052143-654321"
+    },
+    {
+      "code": "up.modinagar",
+      "name": "Modinagar",
+      "description": "Modinagar FSTP",
+      "pincode": [
+        201204
+      ],
+      "logoId": "https://in-egov-assets.s3.ap-south-1.amazonaws.com/in.citya/logo.png",
+      "imageId": null,
+      "domainUrl": "https://www.upyog.niua.org",
+      "type": "CITY",
+      "twitterUrl": null,
+      "facebookUrl": null,
+      "emailId": "modinagar@up.gov.in",
+      "OfficeTimings": {
+        "Mon - Fri": "9.00 AM - 6.00 PM"
+      },
+      "isPopular": true,
+      "city": {
+        "name": "Modinagar",
+        "localName": null,
+        "districtCode": "MODINAGAR",
+        "districtName": null,
+        "districtTenantCode": "up.modinagar",
+        "regionName": null,
+        "ulbGrade": "Nagar Palika",
+        "longitude": 78.44,
+        "latitude": 29.44,
+        "shapeFileLocation": null,
+        "captcha": null,
+        "code": "144",
+        "ddrName": "DDR Modinagar"
+      },
+      "address": "Modinagar Municipal Corporation",
+      "contactNumber": "052144-123456",
+      "helpLineNumber": "052144-654321"
+    },
+    {
+      "code": "up.bulandsaher",
+      "name": "Bulandsaher",
+      "description": "Bulandsaher Co-Treatment",
+      "pincode": [
+        203001
+      ],
+      "logoId": "https://in-egov-assets.s3.ap-south-1.amazonaws.com/in.citya/logo.png",
+      "imageId": null,
+      "domainUrl": "https://www.upyog.niua.org",
+      "type": "CITY",
+      "twitterUrl": null,
+      "facebookUrl": null,
+      "emailId": "bulandsaher@up.gov.in",
+      "OfficeTimings": {
+        "Mon - Fri": "9.00 AM - 6.00 PM"
+      },
+      "isPopular": true,
+      "city": {
+        "name": "Bulandsaher",
+        "localName": null,
+        "districtCode": "BULANDSAHER",
+        "districtName": null,
+        "districtTenantCode": "up.bulandsaher",
+        "regionName": null,
+        "ulbGrade": "Nagar Palika",
+        "longitude": 78.45,
+        "latitude": 29.45,
+        "shapeFileLocation": null,
+        "captcha": null,
+        "code": "145",
+        "ddrName": "DDR Bulandsaher"
+      },
+      "address": "Bulandsaher Municipal Corporation",
+      "contactNumber": "052145-123456",
+      "helpLineNumber": "052145-654321"
+    },
+    {
+      "code": "up.meerut",
+      "name": "Meerut",
+      "description": "Meerut Co-treatment",
+      "pincode": [
+        250001
+      ],
+      "logoId": "https://in-egov-assets.s3.ap-south-1.amazonaws.com/in.citya/logo.png",
+      "imageId": null,
+      "domainUrl": "https://www.upyog.niua.org",
+      "type": "CITY",
+      "twitterUrl": null,
+      "facebookUrl": null,
+      "emailId": "meerut@up.gov.in",
+      "OfficeTimings": {
+        "Mon - Fri": "9.00 AM - 6.00 PM"
+      },
+      "isPopular": true,
+      "city": {
+        "name": "Meerut",
+        "localName": null,
+        "districtCode": "MEERUT",
+        "districtName": null,
+        "districtTenantCode": "up.meerut",
+        "regionName": null,
+        "ulbGrade": "Municipal Corporation",
+        "longitude": 78.46,
+        "latitude": 29.46,
+        "shapeFileLocation": null,
+        "captcha": null,
+        "code": "146",
+        "ddrName": "DDR Meerut"
+      },
+      "address": "Meerut Municipal Corporation",
+      "contactNumber": "052146-123456",
+      "helpLineNumber": "052146-654321"
+    },
+    {
+      "code": "up.jhansi",
+      "name": "Jhansi",
+      "description": "Jhansi FSTP",
+      "pincode": [
+        284001
+      ],
+      "logoId": "https://in-egov-assets.s3.ap-south-1.amazonaws.com/in.citya/logo.png",
+      "imageId": null,
+      "domainUrl": "https://www.upyog.niua.org",
+      "type": "CITY",
+      "twitterUrl": null,
+      "facebookUrl": null,
+      "emailId": "jhansi@up.gov.in",
+      "OfficeTimings": {
+        "Mon - Fri": "9.00 AM - 6.00 PM"
+      },
+      "isPopular": true,
+      "city": {
+        "name": "Jhansi",
+        "localName": null,
+        "districtCode": "JHANSI",
+        "districtName": null,
+        "districtTenantCode": "up.jhansi",
+        "regionName": null,
+        "ulbGrade": "Municipal Corporation",
+        "longitude": 78.47,
+        "latitude": 29.47,
+        "shapeFileLocation": null,
+        "captcha": null,
+        "code": "147",
+        "ddrName": "DDR Jhansi"
+      },
+      "address": "Jhansi Municipal Corporation",
+      "contactNumber": "052147-123456",
+      "helpLineNumber": "052147-654321"
+    },
+   
+    {
+      "code": "up.lalitpur",
+      "name": "Lalitpur",
+      "description": "Lalitpur FSTP",
+      "pincode": [
+        284403
+      ],
+      "logoId": "https://in-egov-assets.s3.ap-south-1.amazonaws.com/in.citya/logo.png",
+      "imageId": null,
+      "domainUrl": "https://www.upyog.niua.org",
+      "type": "CITY",
+      "twitterUrl": null,
+      "facebookUrl": null,
+      "emailId": "lalitpur@up.gov.in",
+      "OfficeTimings": {
+        "Mon - Fri": "9.00 AM - 6.00 PM"
+      },
+      "isPopular": true,
+      "city": {
+        "name": "Lalitpur",
+        "localName": null,
+        "districtCode": "LALITPUR",
+        "districtName": null,
+        "districtTenantCode": "up.lalitpur",
+        "regionName": null,
+        "ulbGrade": "Nagar Palika",
+        "longitude": 78.5,
+        "latitude": 29.5,
+        "shapeFileLocation": null,
+        "captcha": null,
+        "code": "150",
+        "ddrName": "DDR Lalitpur"
+      },
+      "address": "Lalitpur Municipal Corporation",
+      "contactNumber": "052150-123456",
+      "helpLineNumber": "052150-654321"
+    },
+    {
+      "code": "up.unnao",
+      "name": "Unnao",
+      "description": "Unnao FSTP",
+      "pincode": [
+        209801
+      ],
+      "logoId": "https://in-egov-assets.s3.ap-south-1.amazonaws.com/in.citya/logo.png",
+      "imageId": null,
+      "domainUrl": "https://www.upyog.niua.org",
+      "type": "CITY",
+      "twitterUrl": null,
+      "facebookUrl": null,
+      "emailId": "unnao@up.gov.in",
+      "OfficeTimings": {
+        "Mon - Fri": "9.00 AM - 6.00 PM"
+      },
+      "isPopular": true,
+      "city": {
+        "name": "Unnao",
+        "localName": null,
+        "districtCode": "UNNAO",
+        "districtName": null,
+        "districtTenantCode": "up.unnao",
+        "regionName": null,
+        "ulbGrade": "Nagar Palika",
+        "longitude": 78.51,
+        "latitude": 29.51,
+        "shapeFileLocation": null,
+        "captcha": null,
+        "code": "151",
+        "ddrName": "DDR Unnao"
+      },
+      "address": "Unnao Municipal Corporation",
+      "contactNumber": "052151-123456",
+      "helpLineNumber": "052151-654321"
+    },
+    
+    {
+      "code": "up.hardoi",
+      "name": "Hardoi",
+      "description": "Hardoi FSTP",
+      "pincode": [
+        241001
+      ],
+      "logoId": "https://in-egov-assets.s3.ap-south-1.amazonaws.com/in.citya/logo.png",
+      "imageId": null,
+      "domainUrl": "https://www.upyog.niua.org",
+      "type": "CITY",
+      "twitterUrl": null,
+      "facebookUrl": null,
+      "emailId": "hardoi@up.gov.in",
+      "OfficeTimings": {
+        "Mon - Fri": "9.00 AM - 6.00 PM"
+      },
+      "isPopular": true,
+      "city": {
+        "name": "Hardoi",
+        "localName": null,
+        "districtCode": "HARDOI",
+        "districtName": null,
+        "districtTenantCode": "up.hardoi",
+        "regionName": null,
+        "ulbGrade": "Nagar Palika",
+        "longitude": 78.53,
+        "latitude": 29.53,
+        "shapeFileLocation": null,
+        "captcha": null,
+        "code": "153",
+        "ddrName": "DDR Hardoi"
+      },
+      "address": "Hardoi Municipal Corporation",
+      "contactNumber": "052153-123456",
+      "helpLineNumber": "052153-654321"
+    },
+    {
+      "code": "up.farrukhabad",
+      "name": "Farrukhabad",
+      "description": "Farrukhabad FSTP",
+      "pincode": [
+        209625
+      ],
+      "logoId": "https://in-egov-assets.s3.ap-south-1.amazonaws.com/in.citya/logo.png",
+      "imageId": null,
+      "domainUrl": "https://www.upyog.niua.org",
+      "type": "CITY",
+      "twitterUrl": null,
+      "facebookUrl": null,
+      "emailId": "farrukhabad@up.gov.in",
+      "OfficeTimings": {
+        "Mon - Fri": "9.00 AM - 6.00 PM"
+      },
+      "isPopular": true,
+      "city": {
+        "name": "Farrukhabad",
+        "localName": null,
+        "districtCode": "FARRUKHABAD",
+        "districtName": null,
+        "districtTenantCode": "up.farrukhabad",
+        "regionName": null,
+        "ulbGrade": "Nagar Palika",
+        "longitude": 78.54,
+        "latitude": 29.54,
+        "shapeFileLocation": null,
+        "captcha": null,
+        "code": "154",
+        "ddrName": "DDR Farrukhabad"
+      },
+      "address": "Farrukhabad Municipal Corporation",
+      "contactNumber": "052154-123456",
+      "helpLineNumber": "052154-654321"
+    },
+    {
+      "code": "up.agra",
+      "name": "Agra",
+      "description": "Agra Co-Treatment",
+      "pincode": [
+        282001
+      ],
+      "logoId": "https://in-egov-assets.s3.ap-south-1.amazonaws.com/in.citya/logo.png",
+      "imageId": null,
+      "domainUrl": "https://www.upyog.niua.org",
+      "type": "CITY",
+      "twitterUrl": null,
+      "facebookUrl": null,
+      "emailId": "agra@up.gov.in",
+      "OfficeTimings": {
+        "Mon - Fri": "9.00 AM - 6.00 PM"
+      },
+      "isPopular": true,
+      "city": {
+        "name": "Agra",
+        "localName": null,
+        "districtCode": "AGRA",
+        "districtName": null,
+        "districtTenantCode": "up.agra",
+        "regionName": null,
+        "ulbGrade": "Municipal Corporation",
+        "longitude": 78.55,
+        "latitude": 29.55,
+        "shapeFileLocation": null,
+        "captcha": null,
+        "code": "155",
+        "ddrName": "DDR Agra"
+      },
+      "address": "Agra Municipal Corporation",
+      "contactNumber": "052155-123456",
+      "helpLineNumber": "052155-654321"
+    },
+    {
+      "code": "up.mathura",
+      "name": "Mathura",
+      "description": "Mathura Co-Treatment",
+      "pincode": [
+        281001
+      ],
+      "logoId": "https://in-egov-assets.s3.ap-south-1.amazonaws.com/in.citya/logo.png",
+      "imageId": null,
+      "domainUrl": "https://www.upyog.niua.org",
+      "type": "CITY",
+      "twitterUrl": null,
+      "facebookUrl": null,
+      "emailId": "mathura@up.gov.in",
+      "OfficeTimings": {
+        "Mon - Fri": "9.00 AM - 6.00 PM"
+      },
+      "isPopular": true,
+      "city": {
+        "name": "Mathura",
+        "localName": null,
+        "districtCode": "MATHURA",
+        "districtName": null,
+        "districtTenantCode": "up.mathura",
+        "regionName": null,
+        "ulbGrade": "Municipal Corporation",
+        "longitude": 78.56,
+        "latitude": 29.56,
+        "shapeFileLocation": null,
+        "captcha": null,
+        "code": "156",
+        "ddrName": "DDR Mathura"
+      },
+      "address": "Mathura Municipal Corporation",
+      "contactNumber": "052156-123456",
+      "helpLineNumber": "052156-654321"
+    },
+    {
+      "code": "up.orai",
+      "name": "Orai",
+      "description": "Orai FSTP",
+      "pincode": [
+        285001
+      ],
+      "logoId": "https://in-egov-assets.s3.ap-south-1.amazonaws.com/in.citya/logo.png",
+      "imageId": null,
+      "domainUrl": "https://www.upyog.niua.org",
+      "type": "CITY",
+      "twitterUrl": null,
+      "facebookUrl": null,
+      "emailId": "orai@up.gov.in",
+      "OfficeTimings": {
+        "Mon - Fri": "9.00 AM - 6.00 PM"
+      },
+      "isPopular": true,
+      "city": {
+        "name": "Orai",
+        "localName": null,
+        "districtCode": "ORAI",
+        "districtName": null,
+        "districtTenantCode": "up.orai",
+        "regionName": null,
+        "ulbGrade": "Nagar Palika",
+        "longitude": 78.57,
+        "latitude": 29.57,
+        "shapeFileLocation": null,
+        "captcha": null,
+        "code": "157",
+        "ddrName": "DDR Orai"
+      },
+      "address": "Orai Municipal Corporation",
+      "contactNumber": "052157-123456",
+      "helpLineNumber": "052157-654321"
+    },
+    {
+      "code": "up.etawah",
+      "name": "Etawah",
+      "description": "Etawah Co-Treatment",
+      "pincode": [
+        206001
+      ],
+      "logoId": "https://in-egov-assets.s3.ap-south-1.amazonaws.com/in.citya/logo.png",
+      "imageId": null,
+      "domainUrl": "https://www.upyog.niua.org",
+      "type": "CITY",
+      "twitterUrl": null,
+      "facebookUrl": null,
+      "emailId": "etawah@up.gov.in",
+      "OfficeTimings": {
+        "Mon - Fri": "9.00 AM - 6.00 PM"
+      },
+      "isPopular": true,
+      "city": {
+        "name": "Etawah",
+        "localName": null,
+        "districtCode": "ETAWAH",
+        "districtName": null,
+        "districtTenantCode": "up.etawah",
+        "regionName": null,
+        "ulbGrade": "Nagar Palika",
+        "longitude": 78.58,
+        "latitude": 29.58,
+        "shapeFileLocation": null,
+        "captcha": null,
+        "code": "158",
+        "ddrName": "DDR Etawah"
+      },
+      "address": "Etawah Municipal Corporation",
+      "contactNumber": "052158-123456",
+      "helpLineNumber": "052158-654321"
+    },
+    {
+      "code": "up.shahjahanpur",
+      "name": "Shahjahanpur",
+      "description": "Shahjahanpur FSTP",
+      "pincode": [
+        242001
+      ],
+      "logoId": "https://in-egov-assets.s3.ap-south-1.amazonaws.com/in.citya/logo.png",
+      "imageId": null,
+      "domainUrl": "https://www.upyog.niua.org",
+      "type": "CITY",
+      "twitterUrl": null,
+      "facebookUrl": null,
+      "emailId": "shahjahanpur@up.gov.in",
+      "OfficeTimings": {
+        "Mon - Fri": "9.00 AM - 6.00 PM"
+      },
+      "isPopular": true,
+      "city": {
+        "name": "Shahjahanpur",
+        "localName": null,
+        "districtCode": "SHAHJAHANPUR",
+        "districtName": null,
+        "districtTenantCode": "up.shahjahanpur",
+        "regionName": null,
+        "ulbGrade": "Municipal Corporation",
+        "longitude": 78.59,
+        "latitude": 29.59,
+        "shapeFileLocation": null,
+        "captcha": null,
+        "code": "159",
+        "ddrName": "DDR Shahjahanpur"
+      },
+      "address": "Shahjahanpur Municipal Corporation",
+      "contactNumber": "052159-123456",
+      "helpLineNumber": "052159-654321"
+    }
+  ]
+}

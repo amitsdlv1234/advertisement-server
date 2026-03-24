@@ -1,0 +1,12 @@
+{
+    "tenantId": "up",
+    "moduleName": "BPA",
+    "Landing": [
+        {
+            "id": 1,
+            "occupancy": "residential",
+            "permissible": 1,
+            "active": true
+        }
+    ]
+}

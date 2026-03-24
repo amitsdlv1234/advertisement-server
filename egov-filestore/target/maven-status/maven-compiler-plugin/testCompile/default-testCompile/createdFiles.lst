@@ -1,0 +1,13 @@
+org/egov/filestore/domain/service/StorageServiceTest.class
+org/egov/filestore/domain/model/FileInfoTest.class
+org/egov/filestore/repository/impl/AzureBlobStorageImplTest.class
+org/egov/filestore/utils/StorageUtilTest.class
+org/egov/filestore/persistence/entity/ArtifactTest.class
+org/egov/filestore/repository/impl/minio/MinioRepositoryTest.class
+org/egov/filestore/persistence/repository/ArtifactRepositoryTest.class
+org/egov/filestore/domain/service/IdGeneratorServiceTest.class
+org/egov/filestore/web/controller/StorageControllerTest.class
+org/egov/filestore/domain/model/FileLocationTest.class
+org/egov/filestore/web/contract/ResponseFactoryTest.class
+org/egov/filestore/TestConfiguration.class
+org/egov/filestore/domain/model/ArtifactTest.class

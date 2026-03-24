@@ -1,0 +1,9 @@
+{
+    "tenantId": "up.lucknow",
+    "moduleName": "FSM",
+    "zeroPricing": [
+        {
+            "zeroPricingStatus": false
+        }
+    ]
+}

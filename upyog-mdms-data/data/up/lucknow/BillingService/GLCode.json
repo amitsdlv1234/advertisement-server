@@ -1,0 +1,17 @@
+{
+    "tenantId": "up.lucknow",
+    "moduleName": "BillingService",
+    "GLCode": [
+        {
+            "code": "BIRTH_CERT",
+            "glcode": null,
+            "cb": "up.lucknow"
+        },
+        {
+            "code": "DEATH_CERT",
+            "glcode": null,
+            "cb": "up.lucknow"
+        }
+    ]
+    
+}

@@ -1,0 +1,682 @@
+{
+  "tenantId": "up",
+  "moduleName": "tenant",
+  "tenantInfo": [
+    {
+      "code": "up.agra",
+      "districtCode": "AGRA",
+      "population": "",
+      "malePopulation": "",
+      "femalePopultion": "",
+      "workingPopulation": "",
+      "literacyRate": "",
+      "languagesSpoken": [
+        "HN",
+        "EN"
+      ]
+    },
+    {
+      "code": "up.akbarpur",
+      "districtCode": "AKBARPUR",
+      "population": "",
+      "malePopulation": "",
+      "femalePopultion": "",
+      "workingPopulation": "",
+      "literacyRate": "",
+      "languagesSpoken": [
+        "HN",
+        "EN"
+      ]
+    },
+    {
+      "code": "up.aligarh",
+      "districtCode": "ALIGARH",
+      "population": "",
+      "malePopulation": "",
+      "femalePopultion": "",
+      "workingPopulation": "",
+      "literacyRate": "",
+      "languagesSpoken": [
+        "HN",
+        "EN"
+      ]
+    },
+    {
+      "code": "up.amroha",
+      "districtCode": "AMROHA",
+      "population": "",
+      "malePopulation": "",
+      "femalePopultion": "",
+      "workingPopulation": "",
+      "literacyRate": "",
+      "languagesSpoken": [
+        "HN",
+        "EN"
+      ]
+    },
+    {
+      "code": "up.ayodhya",
+      "districtCode": "AYODHYA",
+      "population": "",
+      "malePopulation": "",
+      "femalePopultion": "",
+      "workingPopulation": "",
+      "literacyRate": "",
+      "languagesSpoken": [
+        "HN",
+        "EN"
+      ]
+    },
+    {
+      "code": "up.azamgarh",
+      "districtCode": "AZAMGARH",
+      "population": "",
+      "malePopulation": "",
+      "femalePopultion": "",
+      "workingPopulation": "",
+      "literacyRate": "",
+      "languagesSpoken": [
+        "HN",
+        "EN"
+      ]
+    },
+    {
+      "code": "up.baghpat",
+      "districtCode": "BAGHPAT",
+      "population": "",
+      "malePopulation": "",
+      "femalePopultion": "",
+      "workingPopulation": "",
+      "literacyRate": "",
+      "languagesSpoken": [
+        "HN",
+        "EN"
+      ]
+    },
+    {
+      "code": "up.bahraich",
+      "districtCode": "BAHRAICH",
+      "population": "",
+      "malePopulation": "",
+      "femalePopultion": "",
+      "workingPopulation": "",
+      "literacyRate": "",
+      "languagesSpoken": [
+        "HN",
+        "EN"
+      ]
+    },
+    {
+      "code": "up.banda",
+      "districtCode": "BANDA",
+      "population": "",
+      "malePopulation": "",
+      "femalePopultion": "",
+      "workingPopulation": "",
+      "literacyRate": "",
+      "languagesSpoken": [
+        "HN",
+        "EN"
+      ]
+    },
+    {
+      "code": "up.badaun",
+      "districtCode": "BADAUN",
+      "population": "",
+      "malePopulation": "",
+      "femalePopultion": "",
+      "workingPopulation": "",
+      "literacyRate": "",
+      "languagesSpoken": [
+        "HN",
+        "EN"
+      ]
+    },
+    {
+      "code": "up.basti",
+      "districtCode": "BASTI",
+      "population": "",
+      "malePopulation": "",
+      "femalePopultion": "",
+      "workingPopulation": "",
+      "literacyRate": "",
+      "languagesSpoken": [
+        "HN",
+        "EN"
+      ]
+    },
+    {
+      "code": "up.bijnor",
+      "districtCode": "BIJNOR",
+      "population": "",
+      "malePopulation": "",
+      "femalePopultion": "",
+      "workingPopulation": "",
+      "literacyRate": "",
+      "languagesSpoken": [
+        "HN",
+        "EN"
+      ]
+    },
+    {
+      "code": "up.bulandshahr",
+      "districtCode": "BULANDSHAHR",
+      "population": "",
+      "malePopulation": "",
+      "femalePopultion": "",
+      "workingPopulation": "",
+      "literacyRate": "",
+      "languagesSpoken": [
+        "HN",
+        "EN"
+      ]
+    },
+    {
+      "code": "up.deoria",
+      "districtCode": "DEORIA",
+      "population": "",
+      "malePopulation": "",
+      "femalePopultion": "",
+      "workingPopulation": "",
+      "literacyRate": "",
+      "languagesSpoken": [
+        "HN",
+        "EN"
+      ]
+    },
+    {
+      "code": "up.etawah",
+      "districtCode": "ETAWAH",
+      "population": "",
+      "malePopulation": "",
+      "femalePopultion": "",
+      "workingPopulation": "",
+      "literacyRate": "",
+      "languagesSpoken": [
+        "HN",
+        "EN"
+      ]
+    },
+    {
+      "code": "up.farrukhabad",
+      "districtCode": "FARRUKHABAD",
+      "population": "",
+      "malePopulation": "",
+      "femalePopultion": "",
+      "workingPopulation": "",
+      "literacyRate": "",
+      "languagesSpoken": [
+        "HN",
+        "EN"
+      ]
+    },
+    {
+      "code": "up.fatehpur",
+      "districtCode": "FATEHPUR",
+      "population": "",
+      "malePopulation": "",
+      "femalePopultion": "",
+      "workingPopulation": "",
+      "literacyRate": "",
+      "languagesSpoken": [
+        "HN",
+        "EN"
+      ]
+    },
+    {
+      "code": "up.firozabad",
+      "districtCode": "FIROZABAD",
+      "population": "",
+      "malePopulation": "",
+      "femalePopultion": "",
+      "workingPopulation": "",
+      "literacyRate": "",
+      "languagesSpoken": [
+        "HN",
+        "EN"
+      ]
+    },
+    {
+      "code": "up.ghaziabad",
+      "districtCode": "GHAZIABAD",
+      "population": "",
+      "malePopulation": "",
+      "femalePopultion": "",
+      "workingPopulation": "",
+      "literacyRate": "",
+      "languagesSpoken": [
+        "HN",
+        "EN"
+      ]
+    },
+    {
+      "code": "up.gonda",
+      "districtCode": "GONDA",
+      "population": "",
+      "malePopulation": "",
+      "femalePopultion": "",
+      "workingPopulation": "",
+      "literacyRate": "",
+      "languagesSpoken": [
+        "HN",
+        "EN"
+      ]
+    },
+    {
+      "code": "up.gorakhpur",
+      "districtCode": "GORAKHPUR",
+      "population": "",
+      "malePopulation": "",
+      "femalePopultion": "",
+      "workingPopulation": "",
+      "literacyRate": "",
+      "languagesSpoken": [
+        "HN",
+        "EN"
+      ]
+    },
+    {
+      "code": "up.hardoi",
+      "districtCode": "HARDOI",
+      "population": "",
+      "malePopulation": "",
+      "femalePopultion": "",
+      "workingPopulation": "",
+      "literacyRate": "",
+      "languagesSpoken": [
+        "HN",
+        "EN"
+      ]
+    },
+    {
+      "code": "up.hapur",
+      "districtCode": "HAPUR",
+      "population": "",
+      "malePopulation": "",
+      "femalePopultion": "",
+      "workingPopulation": "",
+      "literacyRate": "",
+      "languagesSpoken": [
+        "HN",
+        "EN"
+      ]
+    },
+    {
+      "code": "up.hathras",
+      "districtCode": "HATHRAS",
+      "population": "",
+      "malePopulation": "",
+      "femalePopultion": "",
+      "workingPopulation": "",
+      "literacyRate": "",
+      "languagesSpoken": [
+        "HN",
+        "EN"
+      ]
+    },
+    {
+      "code": "up.jalaun",
+      "districtCode": "JALAUN",
+      "population": "",
+      "malePopulation": "",
+      "femalePopultion": "",
+      "workingPopulation": "",
+      "literacyRate": "",
+      "languagesSpoken": [
+        "HN",
+        "EN"
+      ]
+    },
+    {
+      "code": "up.jaunpur",
+      "districtCode": "JAUNPUR",
+      "population": "",
+      "malePopulation": "",
+      "femalePopultion": "",
+      "workingPopulation": "",
+      "literacyRate": "",
+      "languagesSpoken": [
+        "HN",
+        "EN"
+      ]
+    },
+    {
+      "code": "up.jhansi",
+      "districtCode": "JHANSI",
+      "population": "",
+      "malePopulation": "",
+      "femalePopultion": "",
+      "workingPopulation": "",
+      "literacyRate": "",
+      "languagesSpoken": [
+        "HN",
+        "EN"
+      ]
+    },
+    {
+      "code": "up.kanpur",
+      "districtCode": "KANPUR",
+      "population": "",
+      "malePopulation": "",
+      "femalePopultion": "",
+      "workingPopulation": "",
+      "literacyRate": "",
+      "languagesSpoken": [
+        "HN",
+        "EN"
+      ]
+    },
+    {
+      "code": "up.lakhimpur",
+      "districtCode": "LAKHIMPUR",
+      "population": "",
+      "malePopulation": "",
+      "femalePopultion": "",
+      "workingPopulation": "",
+      "literacyRate": "",
+      "languagesSpoken": [
+        "HN",
+        "EN"
+      ]
+    },
+    {
+      "code": "up.lalitpur",
+      "districtCode": "LALITPUR",
+      "population": "",
+      "malePopulation": "",
+      "femalePopultion": "",
+      "workingPopulation": "",
+      "literacyRate": "",
+      "languagesSpoken": [
+        "HN",
+        "EN"
+      ]
+    },
+    {
+      "code": "up.lucknow",
+      "districtCode": "LUCKNOW",
+      "population": "",
+      "malePopulation": "",
+      "femalePopultion": "",
+      "workingPopulation": "",
+      "literacyRate": "",
+      "languagesSpoken": [
+        "HN",
+        "EN"
+      ]
+    },
+    {
+      "code": "up.mainpuri",
+      "districtCode": "MAINPURI",
+      "population": "",
+      "malePopulation": "",
+      "femalePopultion": "",
+      "workingPopulation": "",
+      "literacyRate": "",
+      "languagesSpoken": [
+        "HN",
+        "EN"
+      ]
+    },
+    {
+      "code": "up.mathura",
+      "districtCode": "MATHURA",
+      "population": "",
+      "malePopulation": "",
+      "femalePopultion": "",
+      "workingPopulation": "",
+      "literacyRate": "",
+      "languagesSpoken": [
+        "HN",
+        "EN"
+      ]
+    },
+    {
+      "code": "up.mau",
+      "districtCode": "MAU",
+      "population": "",
+      "malePopulation": "",
+      "femalePopultion": "",
+      "workingPopulation": "",
+      "literacyRate": "",
+      "languagesSpoken": [
+        "HN",
+        "EN"
+      ]
+    },
+    {
+      "code": "up.meerut",
+      "districtCode": "MEERUT",
+      "population": "",
+      "malePopulation": "",
+      "femalePopultion": "",
+      "workingPopulation": "",
+      "literacyRate": "",
+      "languagesSpoken": [
+        "HN",
+        "EN"
+      ]
+    },
+    {
+      "code": "up.mirzapur",
+      "districtCode": "MIRZAPUR",
+      "population": "",
+      "malePopulation": "",
+      "femalePopultion": "",
+      "workingPopulation": "",
+      "literacyRate": "",
+      "languagesSpoken": [
+        "HN",
+        "EN"
+      ]
+    },
+    {
+      "code": "up.modinagar",
+      "districtCode": "MODINAGAR",
+      "population": "",
+      "malePopulation": "",
+      "femalePopultion": "",
+      "workingPopulation": "",
+      "literacyRate": "",
+      "languagesSpoken": [
+        "HN",
+        "EN"
+      ]
+    },
+    {
+      "code": "up.moradabad",
+      "districtCode": "MORADABAD",
+      "population": "",
+      "malePopulation": "",
+      "femalePopultion": "",
+      "workingPopulation": "",
+      "literacyRate": "",
+      "languagesSpoken": [
+        "HN",
+        "EN"
+      ]
+    },
+    {
+      "code": "up.muzaffarnagar",
+      "districtCode": "MUZAFFARNAGAR",
+      "population": "",
+      "malePopulation": "",
+      "femalePopultion": "",
+      "workingPopulation": "",
+      "literacyRate": "",
+      "languagesSpoken": [
+        "HN",
+        "EN"
+      ]
+    },
+    {
+      "code": "up.pilibhit",
+      "districtCode": "PILIBHIT",
+      "population": "",
+      "malePopulation": "",
+      "femalePopultion": "",
+      "workingPopulation": "",
+      "literacyRate": "",
+      "languagesSpoken": [
+        "HN",
+        "EN"
+      ]
+    },
+    {
+      "code": "up.prayagraj",
+      "districtCode": "PRAYAGRAJ",
+      "population": "",
+      "malePopulation": "",
+      "femalePopultion": "",
+      "workingPopulation": "",
+      "literacyRate": "",
+      "languagesSpoken": [
+        "HN",
+        "EN"
+      ]
+    },
+    {
+      "code": "up.raebareli",
+      "districtCode": "RAEBARELI",
+      "population": "",
+      "malePopulation": "",
+      "femalePopultion": "",
+      "workingPopulation": "",
+      "literacyRate": "",
+      "languagesSpoken": [
+        "HN",
+        "EN"
+      ]
+    },
+    {
+      "code": "up.rampur",
+      "districtCode": "RAMPUR",
+      "population": "",
+      "malePopulation": "",
+      "femalePopultion": "",
+      "workingPopulation": "",
+      "literacyRate": "",
+      "languagesSpoken": [
+        "HN",
+        "EN"
+      ]
+    },
+    {
+      "code": "up.saharanpur",
+      "districtCode": "SAHARANPUR",
+      "population": "",
+      "malePopulation": "",
+      "femalePopultion": "",
+      "workingPopulation": "",
+      "literacyRate": "",
+      "languagesSpoken": [
+        "HN",
+        "EN"
+      ]
+    },
+    {
+      "code": "up.sambhal",
+      "districtCode": "SAMBHAL",
+      "population": "",
+      "malePopulation": "",
+      "femalePopultion": "",
+      "workingPopulation": "",
+      "literacyRate": "",
+      "languagesSpoken": [
+        "HN",
+        "EN"
+      ]
+    },
+    {
+      "code": "up.shahjahanpur",
+      "districtCode": "SHAHJAHANPUR",
+      "population": "",
+      "malePopulation": "",
+      "femalePopultion": "",
+      "workingPopulation": "",
+      "literacyRate": "",
+      "languagesSpoken": [
+        "HN",
+        "EN"
+      ]
+    },
+    {
+      "code": "up.shamli",
+      "districtCode": "SHAMLI",
+      "population": "",
+      "malePopulation": "",
+      "femalePopultion": "",
+      "workingPopulation": "",
+      "literacyRate": "",
+      "languagesSpoken": [
+        "HN",
+        "EN"
+      ]
+    },
+    {
+      "code": "up.sikhohabad",
+      "districtCode": "SIKHOHABAD",
+      "population": "",
+      "malePopulation": "",
+      "femalePopultion": "",
+      "workingPopulation": "",
+      "literacyRate": "",
+      "languagesSpoken": [
+        "HN",
+        "EN"
+      ]
+    },
+    {
+      "code": "up.sitapur",
+      "districtCode": "SITAPUR",
+      "population": "",
+      "malePopulation": "",
+      "femalePopultion": "",
+      "workingPopulation": "",
+      "literacyRate": "",
+      "languagesSpoken": [
+        "HN",
+        "EN"
+      ]
+    },
+    {
+      "code": "up.sultanpur",
+      "districtCode": "SULTANPUR",
+      "population": "",
+      "malePopulation": "",
+      "femalePopultion": "",
+      "workingPopulation": "",
+      "literacyRate": "",
+      "languagesSpoken": [
+        "HN",
+        "EN"
+      ]
+    },
+    {
+      "code": "up.unnao",
+      "districtCode": "UNNAO",
+      "population": "",
+      "malePopulation": "",
+      "femalePopultion": "",
+      "workingPopulation": "",
+      "literacyRate": "",
+      "languagesSpoken": [
+        "HN",
+        "EN"
+      ]
+    },
+    {
+      "code": "up.varanasi",
+      "districtCode": "VARANASI",
+      "population": "",
+      "malePopulation": "",
+      "femalePopultion": "",
+      "workingPopulation": "",
+      "literacyRate": "",
+      "languagesSpoken": [
+        "HN",
+        "EN"
+      ]
+    }
+  ]
+}
